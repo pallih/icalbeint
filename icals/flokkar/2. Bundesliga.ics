@@ -2,44 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - 2. Bundesliga - ical
 BEGIN:VEVENT
-SUMMARY:Hertha Berlin - Karlsruher - 2. Bundesliga - viaplay
-DTSTART:20261128T115500
-DTEND:20261128T125500
-DTSTAMP:20261128T115500Z
-UID:2026-11-28T11:55:00/Hertha Berlin - Karlsruher
-DESCRIPTION:Hertha Berlin - Karlsruher - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Holstein Kiel - Kaiserslautern - 2. Bundesliga - viaplay
-DTSTART:20261128T124700
-DTEND:20261128T134700
-DTSTAMP:20261128T124700Z
-UID:2026-11-28T12:47:00/Holstein Kiel - Kaiserslautern
-DESCRIPTION:Holstein Kiel - Kaiserslautern - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dynamo Dresden - St. Pauli - 2. Bundesliga - viaplay
-DTSTART:20261128T130100
-DTEND:20261128T140100
-DTSTAMP:20261128T130100Z
-UID:2026-11-28T13:01:00/Dynamo Dresden - St. Pauli
-DESCRIPTION:Dynamo Dresden - St. Pauli - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Osnabrück - Hannover - 2. Bundesliga - viaplay
-DTSTART:20261128T192500
-DTEND:20261128T202500
-DTSTAMP:20261128T192500Z
-UID:2026-11-28T19:25:00/Osnabrück - Hannover
-DESCRIPTION:Osnabrück - Hannover - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Braunschweig - Wolfsburg - 2. Bundesliga - viaplay
+SUMMARY:Greuther Fürth - Arminia Bielefeld - 2. Bundesliga - viaplay
 DTSTART:20261129T122500
 DTEND:20261129T132500
 DTSTAMP:20261129T122500Z
-UID:2026-11-29T12:25:00/Braunschweig - Wolfsburg
-DESCRIPTION:Braunschweig - Wolfsburg - 2. Bundesliga
+UID:2026-11-29T12:25:00/Greuther Fürth - Arminia Bielefeld
+DESCRIPTION:Greuther Fürth - Arminia Bielefeld - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Magdeburg - Energie Cottbus - 2. Bundesliga - viaplay
@@ -50,12 +18,20 @@ UID:2026-11-29T12:25:00/Magdeburg - Energie Cottbus
 DESCRIPTION:Magdeburg - Energie Cottbus - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Greuther Fürth - Arminia Bielefeld - 2. Bundesliga - viaplay
+SUMMARY:Braunschweig - Wolfsburg - 2. Bundesliga - viaplay
 DTSTART:20261129T122500
 DTEND:20261129T132500
 DTSTAMP:20261129T122500Z
-UID:2026-11-29T12:25:00/Greuther Fürth - Arminia Bielefeld
-DESCRIPTION:Greuther Fürth - Arminia Bielefeld - 2. Bundesliga
+UID:2026-11-29T12:25:00/Braunschweig - Wolfsburg
+DESCRIPTION:Braunschweig - Wolfsburg - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energie Cottbus - Osnabrück - 2. Bundesliga - viaplay
+DTSTART:20261204T172500
+DTEND:20261204T182500
+DTSTAMP:20261204T172500Z
+UID:2026-12-04T17:25:00/Energie Cottbus - Osnabrück
+DESCRIPTION:Energie Cottbus - Osnabrück - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Arminia Bielefeld - Dynamo Dresden - 2. Bundesliga - viaplay
@@ -66,11 +42,35 @@ UID:2026-12-04T17:25:00/Arminia Bielefeld - Dynamo Dresden
 DESCRIPTION:Arminia Bielefeld - Dynamo Dresden - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Energie Cottbus - Osnabrück - 2. Bundesliga - viaplay
-DTSTART:20261204T172500
-DTEND:20261204T182500
-DTSTAMP:20261204T172500Z
-UID:2026-12-04T17:25:00/Energie Cottbus - Osnabrück
-DESCRIPTION:Energie Cottbus - Osnabrück - 2. Bundesliga
+SUMMARY:Nürnberg - Bochum - 2. Bundesliga - viaplay
+DTSTART:20261205T115500
+DTEND:20261205T125500
+DTSTAMP:20261205T115500Z
+UID:2026-12-05T11:55:00/Nürnberg - Bochum
+DESCRIPTION:Nürnberg - Bochum - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karlsruher - Holstein Kiel - 2. Bundesliga - viaplay
+DTSTART:20261205T115500
+DTEND:20261205T125500
+DTSTAMP:20261205T115500Z
+UID:2026-12-05T11:55:00/Karlsruher - Holstein Kiel
+DESCRIPTION:Karlsruher - Holstein Kiel - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kaiserslautern - Greuther Fürth - 2. Bundesliga - viaplay
+DTSTART:20261205T115500
+DTEND:20261205T125500
+DTSTAMP:20261205T115500Z
+UID:2026-12-05T11:55:00/Kaiserslautern - Greuther Fürth
+DESCRIPTION:Kaiserslautern - Greuther Fürth - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hannover - Hertha Berlin - 2. Bundesliga - viaplay
+DTSTART:20261205T192500
+DTEND:20261205T202500
+DTSTAMP:20261205T192500Z
+UID:2026-12-05T19:25:00/Hannover - Hertha Berlin
+DESCRIPTION:Hannover - Hertha Berlin - 2. Bundesliga
 END:VEVENT
 END:VCALENDAR
