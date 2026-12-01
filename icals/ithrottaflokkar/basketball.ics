@@ -2,52 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - basketball - ical
 BEGIN:VEVENT
-SUMMARY:Stofan - Íþróttaþættir - ruv
-DTSTART:20261129T153500
-DTEND:20261129T163500
-DTSTAMP:20261129T153500Z
-UID:2026-11-29T15:35:00/Stofan
-DESCRIPTION:Stofan - Íþróttaþættir
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tyrkland - Ísland - Undankeppni HM karla í körfubolta - ruv
-DTSTART:20261129T155154
-DTEND:20261129T165154
-DTSTAMP:20261129T155154Z
-UID:2026-11-29T15:51:54/Tyrkland - Ísland
-DESCRIPTION:Tyrkland - Ísland - Undankeppni HM karla í körfubolta
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Stofan - Íþróttaþættir - ruv
-DTSTART:20261129T174500
-DTEND:20261129T184500
-DTSTAMP:20261129T174500Z
-UID:2026-11-29T17:45:00/Stofan
-DESCRIPTION:Stofan - Íþróttaþættir
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cavaliers - Heat - NBA - livey
-DTSTART:20261129T203000
-DTEND:20261129T213000
-DTSTAMP:20261129T203000Z
-UID:2026-11-29T20:30:00/Cavaliers - Heat
-DESCRIPTION:Cavaliers - Heat - NBA
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Þór Þorlákshöfn - ÍR - 1. deild kvenna - ap_kkitv_002_prod
-DTSTART:20261130T190500
-DTEND:20261130T200500
-DTSTAMP:20261130T190500Z
-UID:2026-11-30T19:05:00/Þór Þorlákshöfn - ÍR
-DESCRIPTION:Þór Þorlákshöfn - ÍR - 1. deild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ármann - Keflavík - Bónus deild kvenna - synsportisland2
+SUMMARY:KR - Fjölnir - Bónus deild kvenna - synsportisland3
 DTSTART:20261201T190500
 DTEND:20261201T200500
 DTSTAMP:20261201T190500Z
-UID:2026-12-01T19:05:00/Ármann - Keflavík
-DESCRIPTION:Ármann - Keflavík - Bónus deild kvenna
+UID:2026-12-01T19:05:00/KR - Fjölnir
+DESCRIPTION:KR - Fjölnir - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Njarðvík - Stjarnan - Bónus deild kvenna - synsportisland
@@ -58,12 +18,12 @@ UID:2026-12-01T19:05:00/Njarðvík - Stjarnan
 DESCRIPTION:Njarðvík - Stjarnan - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:KR - Fjölnir - Bónus deild kvenna - synsportisland3
+SUMMARY:Ármann - Keflavík - Bónus deild kvenna - synsportisland2
 DTSTART:20261201T190500
 DTEND:20261201T200500
 DTSTAMP:20261201T190500Z
-UID:2026-12-01T19:05:00/KR - Fjölnir
-DESCRIPTION:KR - Fjölnir - Bónus deild kvenna
+UID:2026-12-01T19:05:00/Ármann - Keflavík
+DESCRIPTION:Ármann - Keflavík - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Haukar - Tindastóll - Bónus deild kvenna - synsportisland5
@@ -100,31 +60,6 @@ DESCRIPTION:Bónus körfuboltakvöld kvenna - Bónus körfuboltakvöld kve
  nna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Njarðvík - Álftanes - Bónus deild karla - synsportisland5
-DTSTART:20261203T190500
-DTEND:20261203T200500
-DTSTAMP:20261203T190500Z
-UID:2026-12-03T19:05:00/Njarðvík - Álftanes
-DESCRIPTION:Njarðvík - Álftanes - Bónus deild karla
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grindavík - Höttur - Bónus deild karla - synsportisland3
-DTSTART:20261203T190500
-DTEND:20261203T200500
-DTSTAMP:20261203T190500Z
-UID:2026-12-03T19:05:00/Grindavík - Höttur
-DESCRIPTION:Grindavík - Höttur - Bónus deild karla
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Þór Akureyri - Skallagrímur - 1. deild karla - ap_kkitv_001_pro
- d
-DTSTART:20261203T190500
-DTEND:20261203T200500
-DTSTAMP:20261203T190500Z
-UID:2026-12-03T19:05:00/Þór Akureyri - Skallagrímur
-DESCRIPTION:Þór Akureyri - Skallagrímur - 1. deild karla
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Stjarnan - Tindastóll - Bónus deild karla - synsportisland2
 DTSTART:20261203T190500
 DTEND:20261203T200500
@@ -139,6 +74,31 @@ DTEND:20261203T200500
 DTSTAMP:20261203T190500Z
 UID:2026-12-03T19:05:00/Ármann - Sindri
 DESCRIPTION:Ármann - Sindri - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Njarðvík - Álftanes - Bónus deild karla - synsportisland5
+DTSTART:20261203T190500
+DTEND:20261203T200500
+DTSTAMP:20261203T190500Z
+UID:2026-12-03T19:05:00/Njarðvík - Álftanes
+DESCRIPTION:Njarðvík - Álftanes - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Þór Akureyri - Skallagrímur - 1. deild karla - ap_kkitv_001_pro
+ d
+DTSTART:20261203T190500
+DTEND:20261203T200500
+DTSTAMP:20261203T190500Z
+UID:2026-12-03T19:05:00/Þór Akureyri - Skallagrímur
+DESCRIPTION:Þór Akureyri - Skallagrímur - 1. deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grindavík - Höttur - Bónus deild karla - synsportisland3
+DTSTART:20261203T190500
+DTEND:20261203T200500
+DTSTAMP:20261203T190500Z
+UID:2026-12-03T19:05:00/Grindavík - Höttur
+DESCRIPTION:Grindavík - Höttur - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KFG - Selfoss - 1. deild karla - ap_kkitv_002_prod
@@ -244,5 +204,63 @@ DTEND:20261205T200500
 DTSTAMP:20261205T190500Z
 UID:2026-12-05T19:05:00/KV - ÍA
 DESCRIPTION:KV - ÍA - 1. deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pistons - Celtics - NBA - amazon
+DTSTART:20261206T003000
+DTEND:20261206T013000
+DTSTAMP:20261206T003000Z
+UID:2026-12-06T00:30:00/Pistons - Celtics
+DESCRIPTION:Pistons - Celtics - NBA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trail Blazers - Grizzlies - NBA - amazon
+DTSTART:20261206T030000
+DTEND:20261206T040000
+DTSTAMP:20261206T030000Z
+UID:2026-12-06T03:00:00/Trail Blazers - Grizzlies
+DESCRIPTION:Trail Blazers - Grizzlies - NBA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Máni - Selfoss - 2. deild karla - ap_kkitv_004_prod
+DTSTART:20261206T155000
+DTEND:20261206T165000
+DTSTAMP:20261206T155000Z
+UID:2026-12-06T15:50:00/Máni - Selfoss
+DESCRIPTION:Máni - Selfoss - 2. deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Njarðvík - Vængir Júpíters - 2. deild karla - ap_kkitv_001_pr
+ od
+DTSTART:20261206T155000
+DTEND:20261206T165000
+DTSTAMP:20261206T155000Z
+UID:2026-12-06T15:50:00/Njarðvík - Vængir Júpíters
+DESCRIPTION:Njarðvík - Vængir Júpíters - 2. deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Haukar - Augnablik - 2. deild karla - ap_kkitv_005_prod
+DTSTART:20261206T175000
+DTEND:20261206T185000
+DTSTAMP:20261206T175000Z
+UID:2026-12-06T17:50:00/Haukar - Augnablik
+DESCRIPTION:Haukar - Augnablik - 2. deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Laugdælir - Vestri - 2. deild karla - ap_kkitv_002_prod
+DTSTART:20261206T175000
+DTEND:20261206T185000
+DTSTAMP:20261206T175000Z
+UID:2026-12-06T17:50:00/Laugdælir - Vestri
+DESCRIPTION:Laugdælir - Vestri - 2. deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Léttir - Þór Þorlákshöfn - 2. deild karla - ap_kkitv_003_pro
+ d
+DTSTART:20261206T175000
+DTEND:20261206T185000
+DTSTAMP:20261206T175000Z
+UID:2026-12-06T17:50:00/Léttir - Þór Þorlákshöfn
+DESCRIPTION:Léttir - Þór Þorlákshöfn - 2. deild karla
 END:VEVENT
 END:VCALENDAR
