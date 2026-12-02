@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - basketball - ical
 BEGIN:VEVENT
-SUMMARY:KR - Fjölnir - Bónus deild kvenna - synsportisland3
-DTSTART:20261201T190500
-DTEND:20261201T200500
-DTSTAMP:20261201T190500Z
-UID:2026-12-01T19:05:00/KR - Fjölnir
-DESCRIPTION:KR - Fjölnir - Bónus deild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Njarðvík - Stjarnan - Bónus deild kvenna - synsportisland
-DTSTART:20261201T190500
-DTEND:20261201T200500
-DTSTAMP:20261201T190500Z
-UID:2026-12-01T19:05:00/Njarðvík - Stjarnan
-DESCRIPTION:Njarðvík - Stjarnan - Bónus deild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ármann - Keflavík - Bónus deild kvenna - synsportisland2
-DTSTART:20261201T190500
-DTEND:20261201T200500
-DTSTAMP:20261201T190500Z
-UID:2026-12-01T19:05:00/Ármann - Keflavík
-DESCRIPTION:Ármann - Keflavík - Bónus deild kvenna
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Haukar - Tindastóll - Bónus deild kvenna - synsportisland5
 DTSTART:20261202T175000
 DTEND:20261202T185000
@@ -60,20 +36,13 @@ DESCRIPTION:Bónus körfuboltakvöld kvenna - Bónus körfuboltakvöld kve
  nna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Stjarnan - Tindastóll - Bónus deild karla - synsportisland2
+SUMMARY:Þór Akureyri - Skallagrímur - 1. deild karla - ap_kkitv_001_pro
+ d
 DTSTART:20261203T190500
 DTEND:20261203T200500
 DTSTAMP:20261203T190500Z
-UID:2026-12-03T19:05:00/Stjarnan - Tindastóll
-DESCRIPTION:Stjarnan - Tindastóll - Bónus deild karla
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ármann - Sindri - Bónus deild karla - synsportisland4
-DTSTART:20261203T190500
-DTEND:20261203T200500
-DTSTAMP:20261203T190500Z
-UID:2026-12-03T19:05:00/Ármann - Sindri
-DESCRIPTION:Ármann - Sindri - Bónus deild karla
+UID:2026-12-03T19:05:00/Þór Akureyri - Skallagrímur
+DESCRIPTION:Þór Akureyri - Skallagrímur - 1. deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Njarðvík - Álftanes - Bónus deild karla - synsportisland5
@@ -84,13 +53,12 @@ UID:2026-12-03T19:05:00/Njarðvík - Álftanes
 DESCRIPTION:Njarðvík - Álftanes - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Þór Akureyri - Skallagrímur - 1. deild karla - ap_kkitv_001_pro
- d
+SUMMARY:Ármann - Sindri - Bónus deild karla - synsportisland4
 DTSTART:20261203T190500
 DTEND:20261203T200500
 DTSTAMP:20261203T190500Z
-UID:2026-12-03T19:05:00/Þór Akureyri - Skallagrímur
-DESCRIPTION:Þór Akureyri - Skallagrímur - 1. deild karla
+UID:2026-12-03T19:05:00/Ármann - Sindri
+DESCRIPTION:Ármann - Sindri - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Grindavík - Höttur - Bónus deild karla - synsportisland3
@@ -99,6 +67,14 @@ DTEND:20261203T200500
 DTSTAMP:20261203T190500Z
 UID:2026-12-03T19:05:00/Grindavík - Höttur
 DESCRIPTION:Grindavík - Höttur - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stjarnan - Tindastóll - Bónus deild karla - synsportisland2
+DTSTART:20261203T190500
+DTEND:20261203T200500
+DTSTAMP:20261203T190500Z
+UID:2026-12-03T19:05:00/Stjarnan - Tindastóll
+DESCRIPTION:Stjarnan - Tindastóll - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KFG - Selfoss - 1. deild karla - ap_kkitv_002_prod
@@ -262,5 +238,21 @@ DTEND:20261206T185000
 DTSTAMP:20261206T175000Z
 UID:2026-12-06T17:50:00/Léttir - Þór Þorlákshöfn
 DESCRIPTION:Léttir - Þór Þorlákshöfn - 2. deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TBD - TBD - NBA - amazon
+DTSTART:20261208T050000
+DTEND:20261208T060000
+DTSTAMP:20261208T050000Z
+UID:2026-12-08T05:00:00/TBD - TBD
+DESCRIPTION:TBD - TBD - NBA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Haukar - Vængir Júpíters - 2. deild karla - ap_kkitv_002_prod
+DTSTART:20261208T202000
+DTEND:20261208T212000
+DTSTAMP:20261208T202000Z
+UID:2026-12-08T20:20:00/Haukar - Vængir Júpíters
+DESCRIPTION:Haukar - Vængir Júpíters - 2. deild karla
 END:VEVENT
 END:VCALENDAR

@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - viaplay - ical
 BEGIN:VEVENT
-SUMMARY:World Darts Championship - Dregið - PDC Darts - viaplay
-DTSTART:20261130T163000
-DTEND:20261130T173000
-DTSTAMP:20261130T163000Z
-UID:2026-11-30T16:30:00/World Darts Championship - Dregið
-DESCRIPTION:World Darts Championship - Dregið - PDC Darts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Füchse Berlin - Hannover-Burgdorf - Bundesliga - viaplay
-DTSTART:20261130T175500
-DTEND:20261130T185500
-DTSTAMP:20261130T175500Z
-UID:2026-11-30T17:55:00/Füchse Berlin - Hannover-Burgdorf
-DESCRIPTION:Füchse Berlin - Hannover-Burgdorf - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mosconi Cup - Pool - viaplay
-DTSTART:20261130T180000
-DTEND:20261130T190000
-DTSTAMP:20261130T180000Z
-UID:2026-11-30T18:00:00/Mosconi Cup
-DESCRIPTION:Mosconi Cup - Pool
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Malmö - Brynäs - SHL - viaplay
 DTSTART:20261203T175500
 DTEND:20261203T185500
@@ -40,6 +16,25 @@ DTEND:20261204T102500
 DTSTAMP:20261204T092500Z
 UID:2026-12-04T09:25:00/Abu Dhabi Kappaksturinn (Æfing 1)
 DESCRIPTION:Abu Dhabi Kappaksturinn (Æfing 1) - Formula 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Onboard (Abu Dhabi Kappaksturinn | Æfing 1) - Formula 1 - viaplay
+DTSTART:20261204T093000
+DTEND:20261204T103000
+DTSTAMP:20261204T093000Z
+UID:2026-12-04T09:30:00/Onboard (Abu Dhabi Kappaksturinn | Æfing 1)
+DESCRIPTION:Onboard (Abu Dhabi Kappaksturinn | Æfing 1) - Formula 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Track Positioning (Abu Dhabi Kappaksturinn | Æfing 1) - Formula 1
+  - viaplay
+DTSTART:20261204T093000
+DTEND:20261204T103000
+DTSTAMP:20261204T093000Z
+UID:2026-12-04T09:30:00/Track Positioning (Abu Dhabi Kappaksturinn | Æfin
+ g 1)
+DESCRIPTION:Track Positioning (Abu Dhabi Kappaksturinn | Æfing 1) - Formu
+ la 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Timing (Abu Dhabi Kappaksturinn | Æfing 1) - Formula 1 - viaplay
@@ -58,25 +53,6 @@ UID:2026-12-04T09:30:00/Pitlane (Abu Dhabi Kappaksturinn | Æfing 1)
 DESCRIPTION:Pitlane (Abu Dhabi Kappaksturinn | Æfing 1) - Formula 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Track Positioning (Abu Dhabi Kappaksturinn | Æfing 1) - Formula 1
-  - viaplay
-DTSTART:20261204T093000
-DTEND:20261204T103000
-DTSTAMP:20261204T093000Z
-UID:2026-12-04T09:30:00/Track Positioning (Abu Dhabi Kappaksturinn | Æfin
- g 1)
-DESCRIPTION:Track Positioning (Abu Dhabi Kappaksturinn | Æfing 1) - Formu
- la 1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Onboard (Abu Dhabi Kappaksturinn | Æfing 1) - Formula 1 - viaplay
-DTSTART:20261204T093000
-DTEND:20261204T103000
-DTSTAMP:20261204T093000Z
-UID:2026-12-04T09:30:00/Onboard (Abu Dhabi Kappaksturinn | Æfing 1)
-DESCRIPTION:Onboard (Abu Dhabi Kappaksturinn | Æfing 1) - Formula 1
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Yas Island (Tímatökur) - Formula 2 - viaplay
 DTSTART:20261204T105500
 DTEND:20261204T115500
@@ -91,6 +67,22 @@ DTEND:20261204T135500
 DTSTAMP:20261204T125500Z
 UID:2026-12-04T12:55:00/Abu Dhabi Kappaksturinn (Æfing 2)
 DESCRIPTION:Abu Dhabi Kappaksturinn (Æfing 2) - Formula 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Onboard (Abu Dhabi Kappaksturinn | Æfing 2) - Formula 1 - viaplay
+DTSTART:20261204T130000
+DTEND:20261204T140000
+DTSTAMP:20261204T130000Z
+UID:2026-12-04T13:00:00/Onboard (Abu Dhabi Kappaksturinn | Æfing 2)
+DESCRIPTION:Onboard (Abu Dhabi Kappaksturinn | Æfing 2) - Formula 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Timing (Abu Dhabi Kappaksturinn | Æfing 2) - Formula 1 - viaplay
+DTSTART:20261204T130000
+DTEND:20261204T140000
+DTSTAMP:20261204T130000Z
+UID:2026-12-04T13:00:00/Timing (Abu Dhabi Kappaksturinn | Æfing 2)
+DESCRIPTION:Timing (Abu Dhabi Kappaksturinn | Æfing 2) - Formula 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Track Positioning (Abu Dhabi Kappaksturinn | Æfing 2) - Formula 1
@@ -112,12 +104,12 @@ UID:2026-12-04T13:00:00/Pitlane (Abu Dhabi Kappaksturinn | Æfing 2)
 DESCRIPTION:Pitlane (Abu Dhabi Kappaksturinn | Æfing 2) - Formula 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Onboard (Abu Dhabi Kappaksturinn | Æfing 2) - Formula 1 - viaplay
-DTSTART:20261204T130000
-DTEND:20261204T140000
-DTSTAMP:20261204T130000Z
-UID:2026-12-04T13:00:00/Onboard (Abu Dhabi Kappaksturinn | Æfing 2)
-DESCRIPTION:Onboard (Abu Dhabi Kappaksturinn | Æfing 2) - Formula 1
+SUMMARY:Arminia Bielefeld - Dynamo Dresden - 2. Bundesliga - viaplay
+DTSTART:20261204T172500
+DTEND:20261204T182500
+DTSTAMP:20261204T172500Z
+UID:2026-12-04T17:25:00/Arminia Bielefeld - Dynamo Dresden
+DESCRIPTION:Arminia Bielefeld - Dynamo Dresden - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Energie Cottbus - Osnabrück - 2. Bundesliga - viaplay
@@ -126,14 +118,6 @@ DTEND:20261204T182500
 DTSTAMP:20261204T172500Z
 UID:2026-12-04T17:25:00/Energie Cottbus - Osnabrück
 DESCRIPTION:Energie Cottbus - Osnabrück - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Arminia Bielefeld - Dynamo Dresden - 2. Bundesliga - viaplay
-DTSTART:20261204T172500
-DTEND:20261204T182500
-DTSTAMP:20261204T172500Z
-UID:2026-12-04T17:25:00/Arminia Bielefeld - Dynamo Dresden
-DESCRIPTION:Arminia Bielefeld - Dynamo Dresden - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bietigheim - Gummersbach - Bundesliga - viaplay
@@ -184,14 +168,6 @@ UID:2026-12-05T10:30:00/Pitlane (Abu Dhabi Kappaksturinn | Æfing 3)
 DESCRIPTION:Pitlane (Abu Dhabi Kappaksturinn | Æfing 3) - Formula 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Timing (Abu Dhabi Kappaksturinn | Æfing 3) - Formula 1 - viaplay
-DTSTART:20261205T103000
-DTEND:20261205T113000
-DTSTAMP:20261205T103000Z
-UID:2026-12-05T10:30:00/Timing (Abu Dhabi Kappaksturinn | Æfing 3)
-DESCRIPTION:Timing (Abu Dhabi Kappaksturinn | Æfing 3) - Formula 1
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Track Positioning (Abu Dhabi Kappaksturinn | Æfing 3) - Formula 1
   - viaplay
 DTSTART:20261205T103000
@@ -211,12 +187,20 @@ UID:2026-12-05T10:30:00/Onboard (Abu Dhabi Kappaksturinn | Æfing 3)
 DESCRIPTION:Onboard (Abu Dhabi Kappaksturinn | Æfing 3) - Formula 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Nürnberg - Bochum - 2. Bundesliga - viaplay
+SUMMARY:Timing (Abu Dhabi Kappaksturinn | Æfing 3) - Formula 1 - viaplay
+DTSTART:20261205T103000
+DTEND:20261205T113000
+DTSTAMP:20261205T103000Z
+UID:2026-12-05T10:30:00/Timing (Abu Dhabi Kappaksturinn | Æfing 3)
+DESCRIPTION:Timing (Abu Dhabi Kappaksturinn | Æfing 3) - Formula 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kaiserslautern - Greuther Fürth - 2. Bundesliga - viaplay
 DTSTART:20261205T115500
 DTEND:20261205T125500
 DTSTAMP:20261205T115500Z
-UID:2026-12-05T11:55:00/Nürnberg - Bochum
-DESCRIPTION:Nürnberg - Bochum - 2. Bundesliga
+UID:2026-12-05T11:55:00/Kaiserslautern - Greuther Fürth
+DESCRIPTION:Kaiserslautern - Greuther Fürth - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Karlsruher - Holstein Kiel - 2. Bundesliga - viaplay
@@ -227,12 +211,12 @@ UID:2026-12-05T11:55:00/Karlsruher - Holstein Kiel
 DESCRIPTION:Karlsruher - Holstein Kiel - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Kaiserslautern - Greuther Fürth - 2. Bundesliga - viaplay
+SUMMARY:Nürnberg - Bochum - 2. Bundesliga - viaplay
 DTSTART:20261205T115500
 DTEND:20261205T125500
 DTSTAMP:20261205T115500Z
-UID:2026-12-05T11:55:00/Kaiserslautern - Greuther Fürth
-DESCRIPTION:Kaiserslautern - Greuther Fürth - 2. Bundesliga
+UID:2026-12-05T11:55:00/Nürnberg - Bochum
+DESCRIPTION:Nürnberg - Bochum - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yas Island (Sprettkeppni) - Formula 2 - viaplay
@@ -251,20 +235,20 @@ UID:2026-12-05T12:20:00/Bolton - Blackburn
 DESCRIPTION:Bolton - Blackburn - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bristol City - Swansea - Championship - viaplay
-DTSTART:20261205T122000
-DTEND:20261205T132000
-DTSTAMP:20261205T122000Z
-UID:2026-12-05T12:20:00/Bristol City - Swansea
-DESCRIPTION:Bristol City - Swansea - Championship
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Watford - Millwall - Championship - viaplay
 DTSTART:20261205T122000
 DTEND:20261205T132000
 DTSTAMP:20261205T122000Z
 UID:2026-12-05T12:20:00/Watford - Millwall
 DESCRIPTION:Watford - Millwall - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bristol City - Swansea - Championship - viaplay
+DTSTART:20261205T122000
+DTEND:20261205T132000
+DTSTAMP:20261205T122000Z
+UID:2026-12-05T12:20:00/Bristol City - Swansea
+DESCRIPTION:Bristol City - Swansea - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Middlesbrough - Derby - Championship - viaplay
@@ -329,12 +313,20 @@ UID:2026-12-05T14:10:00/Skellefteå - Frölunda
 DESCRIPTION:Skellefteå - Frölunda - SHL
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Leipzig - Mainz - Bundesliga - viaplay
+SUMMARY:Freiburg - Hoffenheim - Bundesliga - viaplay
 DTSTART:20261205T142000
 DTEND:20261205T152000
 DTSTAMP:20261205T142000Z
-UID:2026-12-05T14:20:00/Leipzig - Mainz
-DESCRIPTION:Leipzig - Mainz - Bundesliga
+UID:2026-12-05T14:20:00/Freiburg - Hoffenheim
+DESCRIPTION:Freiburg - Hoffenheim - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Union Berlin - HSV - Bundesliga - viaplay
+DTSTART:20261205T142000
+DTEND:20261205T152000
+DTSTAMP:20261205T142000Z
+UID:2026-12-05T14:20:00/Union Berlin - HSV
+DESCRIPTION:Union Berlin - HSV - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Goal Arena - The Bundesliga Konferenz - Bundesliga - viaplay
@@ -345,12 +337,12 @@ UID:2026-12-05T14:20:00/Goal Arena - The Bundesliga Konferenz
 DESCRIPTION:Goal Arena - The Bundesliga Konferenz - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Freiburg - Hoffenheim - Bundesliga - viaplay
+SUMMARY:Leipzig - Mainz - Bundesliga - viaplay
 DTSTART:20261205T142000
 DTEND:20261205T152000
 DTSTAMP:20261205T142000Z
-UID:2026-12-05T14:20:00/Freiburg - Hoffenheim
-DESCRIPTION:Freiburg - Hoffenheim - Bundesliga
+UID:2026-12-05T14:20:00/Leipzig - Mainz
+DESCRIPTION:Leipzig - Mainz - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Leverkusen - Mönchengladbach - Bundesliga - viaplay
@@ -359,14 +351,6 @@ DTEND:20261205T152000
 DTSTAMP:20261205T142000Z
 UID:2026-12-05T14:20:00/Leverkusen - Mönchengladbach
 DESCRIPTION:Leverkusen - Mönchengladbach - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Union Berlin - HSV - Bundesliga - viaplay
-DTSTART:20261205T142000
-DTEND:20261205T152000
-DTSTAMP:20261205T142000Z
-UID:2026-12-05T14:20:00/Union Berlin - HSV
-DESCRIPTION:Union Berlin - HSV - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Augsburg - Köln - Bundesliga - viaplay
@@ -385,14 +369,6 @@ UID:2026-12-05T14:45:00/FA Cup Goals Show
 DESCRIPTION:FA Cup Goals Show - FA Cup
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cardiff - Lincoln - Championship - viaplay
-DTSTART:20261205T145000
-DTEND:20261205T155000
-DTSTAMP:20261205T145000Z
-UID:2026-12-05T14:50:00/Cardiff - Lincoln
-DESCRIPTION:Cardiff - Lincoln - Championship
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Wolverhampton - Southampton - Championship - viaplay
 DTSTART:20261205T145000
 DTEND:20261205T155000
@@ -409,6 +385,22 @@ UID:2026-12-05T14:50:00/Stoke - QPR
 DESCRIPTION:Stoke - QPR - Championship
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Charlton - Birmingham - Championship - viaplay
+DTSTART:20261205T145000
+DTEND:20261205T155000
+DTSTAMP:20261205T145000Z
+UID:2026-12-05T14:50:00/Charlton - Birmingham
+DESCRIPTION:Charlton - Birmingham - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cardiff - Lincoln - Championship - viaplay
+DTSTART:20261205T145000
+DTEND:20261205T155000
+DTSTAMP:20261205T145000Z
+UID:2026-12-05T14:50:00/Cardiff - Lincoln
+DESCRIPTION:Cardiff - Lincoln - Championship
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Portsmouth - West Brom - Championship - viaplay
 DTSTART:20261205T145000
 DTEND:20261205T155000
@@ -423,14 +415,6 @@ DTEND:20261205T155000
 DTSTAMP:20261205T145000Z
 UID:2026-12-05T14:50:00/Norwich - Wrexham
 DESCRIPTION:Norwich - Wrexham - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Charlton - Birmingham - Championship - viaplay
-DTSTART:20261205T145000
-DTEND:20261205T155000
-DTSTAMP:20261205T145000Z
-UID:2026-12-05T14:50:00/Charlton - Birmingham
-DESCRIPTION:Charlton - Birmingham - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Frankfurt - Werder Bremen - Bundesliga - viaplay
@@ -465,6 +449,22 @@ UID:2026-12-05T19:25:00/Hannover - Hertha Berlin
 DESCRIPTION:Hannover - Hertha Berlin - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Tokyo - Gran Turismo World Series - viaplay
+DTSTART:20261206T070000
+DTEND:20261206T080000
+DTSTAMP:20261206T070000Z
+UID:2026-12-06T07:00:00/Tokyo
+DESCRIPTION:Tokyo - Gran Turismo World Series
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Longines Hong Kong Cup - Crown Jewels Racing - viaplay
+DTSTART:20261206T090000
+DTEND:20261206T100000
+DTSTAMP:20261206T090000Z
+UID:2026-12-06T09:00:00/Longines Hong Kong Cup
+DESCRIPTION:Longines Hong Kong Cup - Crown Jewels Racing
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Yas Island (Kappakstur) - Formula 2 - viaplay
 DTSTART:20261206T091000
 DTEND:20261206T101000
@@ -479,6 +479,14 @@ DTEND:20261206T125000
 DTSTAMP:20261206T115000Z
 UID:2026-12-06T11:50:00/Burnley - Preston
 DESCRIPTION:Burnley - Preston - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wolfsburg - Magdeburg - 2. Bundesliga - viaplay
+DTSTART:20261206T122500
+DTEND:20261206T132500
+DTSTAMP:20261206T122500Z
+UID:2026-12-06T12:25:00/Wolfsburg - Magdeburg
+DESCRIPTION:Wolfsburg - Magdeburg - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Darmstadt - Braunschweig - 2. Bundesliga - viaplay
@@ -497,14 +505,6 @@ UID:2026-12-06T12:25:00/St. Pauli - Heidenheim
 DESCRIPTION:St. Pauli - Heidenheim - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wolfsburg - Magdeburg - 2. Bundesliga - viaplay
-DTSTART:20261206T122500
-DTEND:20261206T132500
-DTSTAMP:20261206T122500Z
-UID:2026-12-06T12:25:00/Wolfsburg - Magdeburg
-DESCRIPTION:Wolfsburg - Magdeburg - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Abu Dhabi Kappaksturinn (Kappakstur) - Formula 1 - viaplay
 DTSTART:20261206T123000
 DTEND:20261206T133000
@@ -513,12 +513,42 @@ UID:2026-12-06T12:30:00/Abu Dhabi Kappaksturinn (Kappakstur)
 DESCRIPTION:Abu Dhabi Kappaksturinn (Kappakstur) - Formula 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Schalke - Dortmund - Bundesliga - viaplay
-DTSTART:20261206T142000
-DTEND:20261206T152000
-DTSTAMP:20261206T142000Z
-UID:2026-12-06T14:20:00/Schalke - Dortmund
-DESCRIPTION:Schalke - Dortmund - Bundesliga
+SUMMARY:Track Positioning (Abu Dhabi Kappaksturinn | Kappakstur) - Formula
+  1 - viaplay
+DTSTART:20261206T130000
+DTEND:20261206T140000
+DTSTAMP:20261206T130000Z
+UID:2026-12-06T13:00:00/Track Positioning (Abu Dhabi Kappaksturinn | Kappa
+ kstur)
+DESCRIPTION:Track Positioning (Abu Dhabi Kappaksturinn | Kappakstur) - For
+ mula 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pitlane (Abu Dhabi Kappaksturinn | Kappakstur) - Formula 1 - viapl
+ ay
+DTSTART:20261206T130000
+DTEND:20261206T140000
+DTSTAMP:20261206T130000Z
+UID:2026-12-06T13:00:00/Pitlane (Abu Dhabi Kappaksturinn | Kappakstur)
+DESCRIPTION:Pitlane (Abu Dhabi Kappaksturinn | Kappakstur) - Formula 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Onboard (Abu Dhabi Kappaksturinn | Kappakstur) - Formula 1 - viapl
+ ay
+DTSTART:20261206T130000
+DTEND:20261206T140000
+DTSTAMP:20261206T130000Z
+UID:2026-12-06T13:00:00/Onboard (Abu Dhabi Kappaksturinn | Kappakstur)
+DESCRIPTION:Onboard (Abu Dhabi Kappaksturinn | Kappakstur) - Formula 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Timing (Abu Dhabi Kappaksturinn | Kappakstur) - Formula 1 - viapla
+ y
+DTSTART:20261206T130000
+DTEND:20261206T140000
+DTSTAMP:20261206T130000Z
+UID:2026-12-06T13:00:00/Timing (Abu Dhabi Kappaksturinn | Kappakstur)
+DESCRIPTION:Timing (Abu Dhabi Kappaksturinn | Kappakstur) - Formula 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Schalke - Dortmund (Tactical Feed) - Bundesliga - viaplay
@@ -527,6 +557,14 @@ DTEND:20261206T152000
 DTSTAMP:20261206T142000Z
 UID:2026-12-06T14:20:00/Schalke - Dortmund (Tactical Feed)
 DESCRIPTION:Schalke - Dortmund (Tactical Feed) - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Schalke - Dortmund - Bundesliga - viaplay
+DTSTART:20261206T142000
+DTEND:20261206T152000
+DTSTAMP:20261206T142000Z
+UID:2026-12-06T14:20:00/Schalke - Dortmund
+DESCRIPTION:Schalke - Dortmund - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fréttamannafundur (Abu Dhabi Kappaksturinn) - Formula 1 - viaplay
@@ -575,5 +613,141 @@ DTEND:20261206T200000
 DTSTAMP:20261206T190000Z
 UID:2026-12-06T19:00:00/UEL/UECL Magazine
 DESCRIPTION:UEL/UECL Magazine - UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dregið - FA Cup - viaplay
+DTSTART:20261207T183500
+DTEND:20261207T193500
+DTSTAMP:20261207T183500Z
+UID:2026-12-07T18:35:00/Dregið
+DESCRIPTION:Dregið - FA Cup
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Napoli - Club Brugge - UEFA Youth League - viaplay
+DTSTART:20261208T125500
+DTEND:20261208T135500
+DTSTAMP:20261208T125500Z
+UID:2026-12-08T12:55:00/Napoli - Club Brugge
+DESCRIPTION:Napoli - Club Brugge - UEFA Youth League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bayern München - Slavia Praha - UEFA Youth League - viaplay
+DTSTART:20261208T145500
+DTEND:20261208T155500
+DTSTAMP:20261208T145500Z
+UID:2026-12-08T14:55:00/Bayern München - Slavia Praha
+DESCRIPTION:Bayern München - Slavia Praha - UEFA Youth League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Villarreal - Sabah - Champions League - viaplay
+DTSTART:20261208T173500
+DTEND:20261208T183500
+DTSTAMP:20261208T173500Z
+UID:2026-12-08T17:35:00/Villarreal - Sabah
+DESCRIPTION:Villarreal - Sabah - Champions League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Instant Highlights - Champions League - viaplay
+DTSTART:20261208T193000
+DTEND:20261208T203000
+DTSTAMP:20261208T193000Z
+UID:2026-12-08T19:30:00/Instant Highlights
+DESCRIPTION:Instant Highlights - Champions League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Millwall - Sheffield United - Championship - viaplay
+DTSTART:20261208T193500
+DTEND:20261208T203500
+DTSTAMP:20261208T193500Z
+UID:2026-12-08T19:35:00/Millwall - Sheffield United
+DESCRIPTION:Millwall - Sheffield United - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Birmingham - Watford - Championship - viaplay
+DTSTART:20261208T193500
+DTEND:20261208T203500
+DTSTAMP:20261208T193500Z
+UID:2026-12-08T19:35:00/Birmingham - Watford
+DESCRIPTION:Birmingham - Watford - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wrexham - Charlton - Championship - viaplay
+DTSTART:20261208T193500
+DTEND:20261208T203500
+DTSTAMP:20261208T193500Z
+UID:2026-12-08T19:35:00/Wrexham - Charlton
+DESCRIPTION:Wrexham - Charlton - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swansea - Bolton - Championship - viaplay
+DTSTART:20261208T193500
+DTEND:20261208T203500
+DTSTAMP:20261208T193500Z
+UID:2026-12-08T19:35:00/Swansea - Bolton
+DESCRIPTION:Swansea - Bolton - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:West Brom - Cardiff - Championship - viaplay
+DTSTART:20261208T193500
+DTEND:20261208T203500
+DTSTAMP:20261208T193500Z
+UID:2026-12-08T19:35:00/West Brom - Cardiff
+DESCRIPTION:West Brom - Cardiff - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:QPR - Wolverhampton - Championship - viaplay
+DTSTART:20261208T193500
+DTEND:20261208T203500
+DTSTAMP:20261208T193500Z
+UID:2026-12-08T19:35:00/QPR - Wolverhampton
+DESCRIPTION:QPR - Wolverhampton - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blackburn - Norwich - Championship - viaplay
+DTSTART:20261208T193500
+DTEND:20261208T203500
+DTSTAMP:20261208T193500Z
+UID:2026-12-08T19:35:00/Blackburn - Norwich
+DESCRIPTION:Blackburn - Norwich - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aston Villa - PSG - Champions League - viaplay
+DTSTART:20261208T195000
+DTEND:20261208T205000
+DTSTAMP:20261208T195000Z
+UID:2026-12-08T19:50:00/Aston Villa - PSG
+DESCRIPTION:Aston Villa - PSG - Champions League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Man United - Leipzig - Champions League - viaplay
+DTSTART:20261208T195000
+DTEND:20261208T205000
+DTSTAMP:20261208T195000Z
+UID:2026-12-08T19:50:00/Man United - Leipzig
+DESCRIPTION:Man United - Leipzig - Champions League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:West Ham - Middlesbrough - Championship - viaplay
+DTSTART:20261208T195000
+DTEND:20261208T205000
+DTSTAMP:20261208T195000Z
+UID:2026-12-08T19:50:00/West Ham - Middlesbrough
+DESCRIPTION:West Ham - Middlesbrough - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Roma - Sporting - Champions League - viaplay
+DTSTART:20261208T195000
+DTEND:20261208T205000
+DTSTAMP:20261208T195000Z
+UID:2026-12-08T19:50:00/Roma - Sporting
+DESCRIPTION:Roma - Sporting - Champions League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Goalshow - Champions League - viaplay
+DTSTART:20261208T220000
+DTEND:20261208T230000
+DTSTAMP:20261208T220000Z
+UID:2026-12-08T22:00:00/Goalshow
+DESCRIPTION:Goalshow - Champions League
 END:VEVENT
 END:VCALENDAR
