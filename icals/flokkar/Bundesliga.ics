@@ -2,36 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - Bundesliga - ical
 BEGIN:VEVENT
-SUMMARY:Bietigheim - Gummersbach - Bundesliga - viaplay
-DTSTART:20261204T175500
-DTEND:20261204T185500
-DTSTAMP:20261204T175500Z
-UID:2026-12-04T17:55:00/Bietigheim - Gummersbach
-DESCRIPTION:Bietigheim - Gummersbach - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bayern München - Paderborn - Bundesliga - viaplay
-DTSTART:20261204T192000
-DTEND:20261204T202000
-DTSTAMP:20261204T192000Z
-UID:2026-12-04T19:20:00/Bayern München - Paderborn
-DESCRIPTION:Bayern München - Paderborn - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Goal Arena - The Bundesliga Konferenz - Bundesliga - viaplay
+SUMMARY:Union Berlin - HSV - Bundesliga - viaplay
 DTSTART:20261205T142000
 DTEND:20261205T152000
 DTSTAMP:20261205T142000Z
-UID:2026-12-05T14:20:00/Goal Arena - The Bundesliga Konferenz
-DESCRIPTION:Goal Arena - The Bundesliga Konferenz - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Leipzig - Mainz - Bundesliga - viaplay
-DTSTART:20261205T142000
-DTEND:20261205T152000
-DTSTAMP:20261205T142000Z
-UID:2026-12-05T14:20:00/Leipzig - Mainz
-DESCRIPTION:Leipzig - Mainz - Bundesliga
+UID:2026-12-05T14:20:00/Union Berlin - HSV
+DESCRIPTION:Union Berlin - HSV - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Leverkusen - Mönchengladbach - Bundesliga - viaplay
@@ -42,20 +18,12 @@ UID:2026-12-05T14:20:00/Leverkusen - Mönchengladbach
 DESCRIPTION:Leverkusen - Mönchengladbach - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Freiburg - Hoffenheim - Bundesliga - viaplay
+SUMMARY:Leipzig - Mainz - Bundesliga - viaplay
 DTSTART:20261205T142000
 DTEND:20261205T152000
 DTSTAMP:20261205T142000Z
-UID:2026-12-05T14:20:00/Freiburg - Hoffenheim
-DESCRIPTION:Freiburg - Hoffenheim - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Union Berlin - HSV - Bundesliga - viaplay
-DTSTART:20261205T142000
-DTEND:20261205T152000
-DTSTAMP:20261205T142000Z
-UID:2026-12-05T14:20:00/Union Berlin - HSV
-DESCRIPTION:Union Berlin - HSV - Bundesliga
+UID:2026-12-05T14:20:00/Leipzig - Mainz
+DESCRIPTION:Leipzig - Mainz - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Augsburg - Köln - Bundesliga - viaplay
@@ -64,6 +32,22 @@ DTEND:20261205T152000
 DTSTAMP:20261205T142000Z
 UID:2026-12-05T14:20:00/Augsburg - Köln
 DESCRIPTION:Augsburg - Köln - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Freiburg - Hoffenheim - Bundesliga - viaplay
+DTSTART:20261205T142000
+DTEND:20261205T152000
+DTSTAMP:20261205T142000Z
+UID:2026-12-05T14:20:00/Freiburg - Hoffenheim
+DESCRIPTION:Freiburg - Hoffenheim - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Goal Arena - The Bundesliga Konferenz - Bundesliga - viaplay
+DTSTART:20261205T142000
+DTEND:20261205T152000
+DTSTAMP:20261205T142000Z
+UID:2026-12-05T14:20:00/Goal Arena - The Bundesliga Konferenz
+DESCRIPTION:Goal Arena - The Bundesliga Konferenz - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Frankfurt - Werder Bremen - Bundesliga - viaplay
@@ -82,20 +66,20 @@ UID:2026-12-05T18:55:00/Flensburg-Handewitt - Melsungen
 DESCRIPTION:Flensburg-Handewitt - Melsungen - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Schalke - Dortmund (Tactical Feed) - Bundesliga - viaplay
-DTSTART:20261206T142000
-DTEND:20261206T152000
-DTSTAMP:20261206T142000Z
-UID:2026-12-06T14:20:00/Schalke - Dortmund (Tactical Feed)
-DESCRIPTION:Schalke - Dortmund (Tactical Feed) - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Schalke - Dortmund - Bundesliga - viaplay
 DTSTART:20261206T142000
 DTEND:20261206T152000
 DTSTAMP:20261206T142000Z
 UID:2026-12-06T14:20:00/Schalke - Dortmund
 DESCRIPTION:Schalke - Dortmund - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Schalke - Dortmund (Tactical Feed) - Bundesliga - viaplay
+DTSTART:20261206T142000
+DTEND:20261206T152000
+DTSTAMP:20261206T142000Z
+UID:2026-12-06T14:20:00/Schalke - Dortmund (Tactical Feed)
+DESCRIPTION:Schalke - Dortmund (Tactical Feed) - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FRISCH AUF! Göppingen - Magdeburg - Bundesliga - viaplay
@@ -120,5 +104,13 @@ DTEND:20261210T185500
 DTSTAMP:20261210T175500Z
 UID:2026-12-10T17:55:00/Rhein-Neckar Löwen - Erlangen
 DESCRIPTION:Rhein-Neckar Löwen - Erlangen - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HSV - Schalke - Bundesliga - viaplay
+DTSTART:20261211T192000
+DTEND:20261211T202000
+DTSTAMP:20261211T192000Z
+UID:2026-12-11T19:20:00/HSV - Schalke
+DESCRIPTION:HSV - Schalke - Bundesliga
 END:VEVENT
 END:VCALENDAR
