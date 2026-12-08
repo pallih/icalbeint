@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - other - ical
 BEGIN:VEVENT
-SUMMARY:Tokyo - Gran Turismo World Series - viaplay
-DTSTART:20261206T070000
-DTEND:20261206T080000
-DTSTAMP:20261206T070000Z
-UID:2026-12-06T07:00:00/Tokyo
-DESCRIPTION:Tokyo - Gran Turismo World Series
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Round 1 | Day 1 | Afternoon Session - Shoot Out - eurosport1
 DTSTART:20261209T130000
 DTEND:20261209T140000
@@ -67,24 +59,20 @@ UID:2026-12-11T19:30:00/Round 2 | Day 3 | Evening Session
 DESCRIPTION:Round 2 | Day 3 | Evening Session - Shoot Out
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:PyeongChang - Women’s Doubles - | Run 2 - PyeongChang - Women’
- s Doubles - eurosport2
-DTSTART:20261212T065000
-DTEND:20261212T075000
-DTSTAMP:20261212T065000Z
-UID:2026-12-12T06:50:00/PyeongChang - Women’s Doubles - | Run 2
-DESCRIPTION:PyeongChang - Women’s Doubles - | Run 2 - PyeongChang - Wome
- n’s Doubles
+SUMMARY:Luge: World Cup - Luge: World Cup - eurosport1
+DTSTART:20261212T064500
+DTEND:20261212T074500
+DTSTAMP:20261212T064500Z
+UID:2026-12-12T06:45:00/Luge: World Cup
+DESCRIPTION:Luge: World Cup - Luge: World Cup
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:PyeongChang - Men’s Doubles - | Run 2 - PyeongChang - Men’s Do
- ubles - eurosport2
-DTSTART:20261212T071500
-DTEND:20261212T081500
-DTSTAMP:20261212T071500Z
-UID:2026-12-12T07:15:00/PyeongChang - Men’s Doubles - | Run 2
-DESCRIPTION:PyeongChang - Men’s Doubles - | Run 2 - PyeongChang - Men’
- s Doubles
+SUMMARY:Luge: World Cup - Luge: World Cup - eurosport1
+DTSTART:20261212T071000
+DTEND:20261212T081000
+DTSTAMP:20261212T071000Z
+UID:2026-12-12T07:10:00/Luge: World Cup
+DESCRIPTION:Luge: World Cup - Luge: World Cup
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cervinia - Snowboard Cross - | Day 1 - Cervinia - Snowboard Cross 
@@ -135,5 +123,33 @@ DTEND:20261212T233000
 DTSTAMP:20261212T223000Z
 UID:2026-12-12T22:30:00/Final | Day 4 | Night Session
 DESCRIPTION:Final | Day 4 | Night Session - Shoot Out
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Longines Hong Kong Cup - Crown Jewels Racing - viaplay
+DTSTART:20261213T060000
+DTEND:20261213T070000
+DTSTAMP:20261213T060000Z
+UID:2026-12-13T06:00:00/Longines Hong Kong Cup
+DESCRIPTION:Longines Hong Kong Cup - Crown Jewels Racing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PyeongChang - Men’s Singles - | Run 1 - PyeongChang - Men’s Si
+ ngles - eurosport2
+DTSTART:20261213T074500
+DTEND:20261213T084500
+DTSTAMP:20261213T074500Z
+UID:2026-12-13T07:45:00/PyeongChang - Men’s Singles - | Run 1
+DESCRIPTION:PyeongChang - Men’s Singles - | Run 1 - PyeongChang - Men’
+ s Singles
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PyeongChang - Men’s Singles - | Run 2 - PyeongChang - Men’s Si
+ ngles - eurosport2
+DTSTART:20261213T092000
+DTEND:20261213T102000
+DTSTAMP:20261213T092000Z
+UID:2026-12-13T09:20:00/PyeongChang - Men’s Singles - | Run 2
+DESCRIPTION:PyeongChang - Men’s Singles - | Run 2 - PyeongChang - Men’
+ s Singles
 END:VEVENT
 END:VCALENDAR
