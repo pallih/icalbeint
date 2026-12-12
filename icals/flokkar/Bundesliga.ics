@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - Bundesliga - ical
 BEGIN:VEVENT
-SUMMARY:HSV - Schalke - Bundesliga - viaplay
-DTSTART:20261211T192000
-DTEND:20261211T202000
-DTSTAMP:20261211T192000Z
-UID:2026-12-11T19:20:00/HSV - Schalke
-DESCRIPTION:HSV - Schalke - Bundesliga
+SUMMARY:Köln - Leipzig - Bundesliga - viaplay
+DTSTART:20261212T142000
+DTEND:20261212T152000
+DTSTAMP:20261212T142000Z
+UID:2026-12-12T14:20:00/Köln - Leipzig
+DESCRIPTION:Köln - Leipzig - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Paderborn - Elversberg - Bundesliga - viaplay
@@ -16,6 +16,14 @@ DTEND:20261212T152000
 DTSTAMP:20261212T142000Z
 UID:2026-12-12T14:20:00/Paderborn - Elversberg
 DESCRIPTION:Paderborn - Elversberg - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Goal Arena - The Bundesliga Konferenz - Bundesliga - viaplay
+DTSTART:20261212T142000
+DTEND:20261212T152000
+DTSTAMP:20261212T142000Z
+UID:2026-12-12T14:20:00/Goal Arena - The Bundesliga Konferenz
+DESCRIPTION:Goal Arena - The Bundesliga Konferenz - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dortmund - Augsburg - Bundesliga - viaplay
@@ -32,22 +40,6 @@ DTEND:20261212T152000
 DTSTAMP:20261212T142000Z
 UID:2026-12-12T14:20:00/Stuttgart - Union Berlin
 DESCRIPTION:Stuttgart - Union Berlin - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Köln - Leipzig - Bundesliga - viaplay
-DTSTART:20261212T142000
-DTEND:20261212T152000
-DTSTAMP:20261212T142000Z
-UID:2026-12-12T14:20:00/Köln - Leipzig
-DESCRIPTION:Köln - Leipzig - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Goal Arena - The Bundesliga Konferenz - Bundesliga - viaplay
-DTSTART:20261212T142000
-DTEND:20261212T152000
-DTSTAMP:20261212T142000Z
-UID:2026-12-12T14:20:00/Goal Arena - The Bundesliga Konferenz
-DESCRIPTION:Goal Arena - The Bundesliga Konferenz - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mönchengladbach - Frankfurt - Bundesliga - viaplay
@@ -96,5 +88,13 @@ DTEND:20261213T192000
 DTSTAMP:20261213T182000Z
 UID:2026-12-13T18:20:00/Werder Bremen - Leverkusen
 DESCRIPTION:Werder Bremen - Leverkusen - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bayern München - Werder Bremen - Bundesliga - viaplay
+DTSTART:20261218T192000
+DTEND:20261218T202000
+DTSTAMP:20261218T192000Z
+UID:2026-12-18T19:20:00/Bayern München - Werder Bremen
+DESCRIPTION:Bayern München - Werder Bremen - Bundesliga
 END:VEVENT
 END:VCALENDAR

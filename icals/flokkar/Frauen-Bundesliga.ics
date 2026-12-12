@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - Frauen-Bundesliga - ical
 BEGIN:VEVENT
-SUMMARY:Bayern München - Nürnberg - Frauen-Bundesliga - viaplay
-DTSTART:20261211T172500
-DTEND:20261211T182500
-DTSTAMP:20261211T172500Z
-UID:2026-12-11T17:25:00/Bayern München - Nürnberg
-DESCRIPTION:Bayern München - Nürnberg - Frauen-Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Werder Bremen - Frankfurt - Frauen-Bundesliga - viaplay
 DTSTART:20261212T105500
 DTEND:20261212T115500
@@ -32,5 +24,13 @@ DTEND:20261214T175500
 DTSTAMP:20261214T165500Z
 UID:2026-12-14T16:55:00/Leverkusen - Köln
 DESCRIPTION:Leverkusen - Köln - Frauen-Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Frankfurt - Freiburg - Frauen-Bundesliga - viaplay
+DTSTART:20261218T172500
+DTEND:20261218T182500
+DTSTAMP:20261218T172500Z
+UID:2026-12-18T17:25:00/Frankfurt - Freiburg
+DESCRIPTION:Frankfurt - Freiburg - Frauen-Bundesliga
 END:VEVENT
 END:VCALENDAR
