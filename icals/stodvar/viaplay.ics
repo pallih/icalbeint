@@ -18,6 +18,14 @@ UID:2026-12-12T11:45:00/FIA Awards 2026
 DESCRIPTION:FIA Awards 2026 - Formula 1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Hertha Berlin - Darmstadt - 2. Bundesliga - viaplay
+DTSTART:20261212T115500
+DTEND:20261212T125500
+DTSTAMP:20261212T115500Z
+UID:2026-12-12T11:55:00/Hertha Berlin - Darmstadt
+DESCRIPTION:Hertha Berlin - Darmstadt - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Braunschweig - Karlsruher - 2. Bundesliga - viaplay
 DTSTART:20261212T115500
 DTEND:20261212T125500
@@ -32,14 +40,6 @@ DTEND:20261212T125500
 DTSTAMP:20261212T115500Z
 UID:2026-12-12T11:55:00/Holstein Kiel - Hannover
 DESCRIPTION:Holstein Kiel - Hannover - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hertha Berlin - Darmstadt - 2. Bundesliga - viaplay
-DTSTART:20261212T115500
-DTEND:20261212T125500
-DTSTAMP:20261212T115500Z
-UID:2026-12-12T11:55:00/Hertha Berlin - Darmstadt
-DESCRIPTION:Hertha Berlin - Darmstadt - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Stoke - West Brom - Championship - viaplay
@@ -82,14 +82,6 @@ UID:2026-12-12T14:20:00/Köln - Leipzig
 DESCRIPTION:Köln - Leipzig - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Paderborn - Elversberg - Bundesliga - viaplay
-DTSTART:20261212T142000
-DTEND:20261212T152000
-DTSTAMP:20261212T142000Z
-UID:2026-12-12T14:20:00/Paderborn - Elversberg
-DESCRIPTION:Paderborn - Elversberg - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Goal Arena - The Bundesliga Konferenz - Bundesliga - viaplay
 DTSTART:20261212T142000
 DTEND:20261212T152000
@@ -114,12 +106,28 @@ UID:2026-12-12T14:20:00/Stuttgart - Union Berlin
 DESCRIPTION:Stuttgart - Union Berlin - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sheffield United - Burnley - Championship - viaplay
+SUMMARY:Paderborn - Elversberg - Bundesliga - viaplay
+DTSTART:20261212T142000
+DTEND:20261212T152000
+DTSTAMP:20261212T142000Z
+UID:2026-12-12T14:20:00/Paderborn - Elversberg
+DESCRIPTION:Paderborn - Elversberg - Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Portsmouth - Birmingham - Championship - viaplay
 DTSTART:20261212T145000
 DTEND:20261212T155000
 DTSTAMP:20261212T145000Z
-UID:2026-12-12T14:50:00/Sheffield United - Burnley
-DESCRIPTION:Sheffield United - Burnley - Championship
+UID:2026-12-12T14:50:00/Portsmouth - Birmingham
+DESCRIPTION:Portsmouth - Birmingham - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blackburn - Derby - Championship - viaplay
+DTSTART:20261212T145000
+DTEND:20261212T155000
+DTSTAMP:20261212T145000Z
+UID:2026-12-12T14:50:00/Blackburn - Derby
+DESCRIPTION:Blackburn - Derby - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:West Ham - Bristol City - Championship - viaplay
@@ -130,20 +138,20 @@ UID:2026-12-12T14:50:00/West Ham - Bristol City
 DESCRIPTION:West Ham - Bristol City - Championship
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sheffield United - Burnley - Championship - viaplay
+DTSTART:20261212T145000
+DTEND:20261212T155000
+DTSTAMP:20261212T145000Z
+UID:2026-12-12T14:50:00/Sheffield United - Burnley
+DESCRIPTION:Sheffield United - Burnley - Championship
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wolverhampton - Millwall - Championship - viaplay
 DTSTART:20261212T145000
 DTEND:20261212T155000
 DTSTAMP:20261212T145000Z
 UID:2026-12-12T14:50:00/Wolverhampton - Millwall
 DESCRIPTION:Wolverhampton - Millwall - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blackburn - Derby - Championship - viaplay
-DTSTART:20261212T145000
-DTEND:20261212T155000
-DTSTAMP:20261212T145000Z
-UID:2026-12-12T14:50:00/Blackburn - Derby
-DESCRIPTION:Blackburn - Derby - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cardiff - Southampton - Championship - viaplay
@@ -160,14 +168,6 @@ DTEND:20261212T155000
 DTSTAMP:20261212T145000Z
 UID:2026-12-12T14:50:00/Charlton - Swansea
 DESCRIPTION:Charlton - Swansea - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Portsmouth - Birmingham - Championship - viaplay
-DTSTART:20261212T145000
-DTEND:20261212T155000
-DTSTAMP:20261212T145000Z
-UID:2026-12-12T14:50:00/Portsmouth - Birmingham
-DESCRIPTION:Portsmouth - Birmingham - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bahrain (Kappakstur 2) - Ferrari Challenge Middle East - viaplay
@@ -226,14 +226,6 @@ UID:2026-12-13T06:00:00/Longines Hong Kong Cup
 DESCRIPTION:Longines Hong Kong Cup - Crown Jewels Racing
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bochum - Heidenheim - 2. Bundesliga - viaplay
-DTSTART:20261213T122500
-DTEND:20261213T132500
-DTSTAMP:20261213T122500Z
-UID:2026-12-13T12:25:00/Bochum - Heidenheim
-DESCRIPTION:Bochum - Heidenheim - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Osnabrück - St. Pauli - 2. Bundesliga - viaplay
 DTSTART:20261213T122500
 DTEND:20261213T132500
@@ -248,6 +240,14 @@ DTEND:20261213T132500
 DTSTAMP:20261213T122500Z
 UID:2026-12-13T12:25:00/Greuther Fürth - Wolfsburg
 DESCRIPTION:Greuther Fürth - Wolfsburg - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bochum - Heidenheim - 2. Bundesliga - viaplay
+DTSTART:20261213T122500
+DTEND:20261213T132500
+DTSTAMP:20261213T122500Z
+UID:2026-12-13T12:25:00/Bochum - Heidenheim
+DESCRIPTION:Bochum - Heidenheim - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:World Darts Championship - PDC Darts - viaplay
@@ -322,20 +322,20 @@ UID:2026-12-13T18:30:00/Champions League weekly
 DESCRIPTION:Champions League weekly - Champions League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:World Darts Championship - PDC Darts - viaplay
-DTSTART:20261213T190000
-DTEND:20261213T200000
-DTSTAMP:20261213T190000Z
-UID:2026-12-13T19:00:00/World Darts Championship
-DESCRIPTION:World Darts Championship - PDC Darts
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:UEL/UECL Magazine - UEFA Europa League - viaplay
 DTSTART:20261213T190000
 DTEND:20261213T200000
 DTSTAMP:20261213T190000Z
 UID:2026-12-13T19:00:00/UEL/UECL Magazine
 DESCRIPTION:UEL/UECL Magazine - UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Darts Championship - PDC Darts - viaplay
+DTSTART:20261213T190000
+DTEND:20261213T200000
+DTSTAMP:20261213T190000Z
+UID:2026-12-13T19:00:00/World Darts Championship
+DESCRIPTION:World Darts Championship - PDC Darts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Leverkusen - Köln - Frauen-Bundesliga - viaplay
@@ -442,12 +442,44 @@ UID:2026-12-17T19:50:00/Fleetwood - Everton
 DESCRIPTION:Fleetwood - Everton - Carabao Cup
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Inter Club d'Escaldes - AGF - UEFA Conference League - viaplay
+SUMMARY:Pafos - Hearts - UEFA Conference League - viaplay
 DTSTART:20261217T195500
 DTEND:20261217T205500
 DTSTAMP:20261217T195500Z
-UID:2026-12-17T19:55:00/Inter Club d'Escaldes - AGF
-DESCRIPTION:Inter Club d'Escaldes - AGF - UEFA Conference League
+UID:2026-12-17T19:55:00/Pafos - Hearts
+DESCRIPTION:Pafos - Hearts - UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nordsjælland - KuPS - UEFA Conference League - viaplay
+DTSTART:20261217T195500
+DTEND:20261217T205500
+DTSTAMP:20261217T195500Z
+UID:2026-12-17T19:55:00/Nordsjælland - KuPS
+DESCRIPTION:Nordsjælland - KuPS - UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ajax - Getafe - UEFA Conference League - viaplay
+DTSTART:20261217T195500
+DTEND:20261217T205500
+DTSTAMP:20261217T195500Z
+UID:2026-12-17T19:55:00/Ajax - Getafe
+DESCRIPTION:Ajax - Getafe - UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kauno Žalgiris - Freiburg - UEFA Conference League - viaplay
+DTSTART:20261217T195500
+DTEND:20261217T205500
+DTSTAMP:20261217T195500Z
+UID:2026-12-17T19:55:00/Kauno Žalgiris - Freiburg
+DESCRIPTION:Kauno Žalgiris - Freiburg - UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jablonec - Iberia 1999 - UEFA Conference League - viaplay
+DTSTART:20261217T195500
+DTEND:20261217T205500
+DTSTAMP:20261217T195500Z
+UID:2026-12-17T19:55:00/Jablonec - Iberia 1999
+DESCRIPTION:Jablonec - Iberia 1999 - UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Crewe - Salford - League Two - viaplay
@@ -514,36 +546,12 @@ UID:2026-12-17T19:55:00/Rauða Stjarnan - Trabzonspor
 DESCRIPTION:Rauða Stjarnan - Trabzonspor - UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Jablonec - Iberia 1999 - UEFA Conference League - viaplay
+SUMMARY:Braga - Egnatia Rrogozhinë - UEFA Conference League - viaplay
 DTSTART:20261217T195500
 DTEND:20261217T205500
 DTSTAMP:20261217T195500Z
-UID:2026-12-17T19:55:00/Jablonec - Iberia 1999
-DESCRIPTION:Jablonec - Iberia 1999 - UEFA Conference League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kauno Žalgiris - Freiburg - UEFA Conference League - viaplay
-DTSTART:20261217T195500
-DTEND:20261217T205500
-DTSTAMP:20261217T195500Z
-UID:2026-12-17T19:55:00/Kauno Žalgiris - Freiburg
-DESCRIPTION:Kauno Žalgiris - Freiburg - UEFA Conference League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gent - Brann - UEFA Conference League - viaplay
-DTSTART:20261217T195500
-DTEND:20261217T205500
-DTSTAMP:20261217T195500Z
-UID:2026-12-17T19:55:00/Gent - Brann
-DESCRIPTION:Gent - Brann - UEFA Conference League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pafos - Hearts - UEFA Conference League - viaplay
-DTSTART:20261217T195500
-DTEND:20261217T205500
-DTSTAMP:20261217T195500Z
-UID:2026-12-17T19:55:00/Pafos - Hearts
-DESCRIPTION:Pafos - Hearts - UEFA Conference League
+UID:2026-12-17T19:55:00/Braga - Egnatia Rrogozhinë
+DESCRIPTION:Braga - Egnatia Rrogozhinë - UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CSKA Sofia - Thun - UEFA Conference League - viaplay
@@ -554,28 +562,20 @@ UID:2026-12-17T19:55:00/CSKA Sofia - Thun
 DESCRIPTION:CSKA Sofia - Thun - UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Braga - Egnatia Rrogozhinë - UEFA Conference League - viaplay
+SUMMARY:Gent - Brann - UEFA Conference League - viaplay
 DTSTART:20261217T195500
 DTEND:20261217T205500
 DTSTAMP:20261217T195500Z
-UID:2026-12-17T19:55:00/Braga - Egnatia Rrogozhinë
-DESCRIPTION:Braga - Egnatia Rrogozhinë - UEFA Conference League
+UID:2026-12-17T19:55:00/Gent - Brann
+DESCRIPTION:Gent - Brann - UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ajax - Getafe - UEFA Conference League - viaplay
+SUMMARY:Inter Club d'Escaldes - AGF - UEFA Conference League - viaplay
 DTSTART:20261217T195500
 DTEND:20261217T205500
 DTSTAMP:20261217T195500Z
-UID:2026-12-17T19:55:00/Ajax - Getafe
-DESCRIPTION:Ajax - Getafe - UEFA Conference League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nordsjælland - KuPS - UEFA Conference League - viaplay
-DTSTART:20261217T195500
-DTEND:20261217T205500
-DTSTAMP:20261217T195500Z
-UID:2026-12-17T19:55:00/Nordsjælland - KuPS
-DESCRIPTION:Nordsjælland - KuPS - UEFA Conference League
+UID:2026-12-17T19:55:00/Inter Club d'Escaldes - AGF
+DESCRIPTION:Inter Club d'Escaldes - AGF - UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:World Darts Championship - PDC Darts - viaplay
@@ -594,20 +594,20 @@ UID:2026-12-18T17:25:00/Frankfurt - Freiburg
 DESCRIPTION:Frankfurt - Freiburg - Frauen-Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Nürnberg - Osnabrück - 2. Bundesliga - viaplay
-DTSTART:20261218T172500
-DTEND:20261218T182500
-DTSTAMP:20261218T172500Z
-UID:2026-12-18T17:25:00/Nürnberg - Osnabrück
-DESCRIPTION:Nürnberg - Osnabrück - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Energie Cottbus - Holstein Kiel - 2. Bundesliga - viaplay
 DTSTART:20261218T172500
 DTEND:20261218T182500
 DTSTAMP:20261218T172500Z
 UID:2026-12-18T17:25:00/Energie Cottbus - Holstein Kiel
 DESCRIPTION:Energie Cottbus - Holstein Kiel - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nürnberg - Osnabrück - 2. Bundesliga - viaplay
+DTSTART:20261218T172500
+DTEND:20261218T182500
+DTSTAMP:20261218T172500Z
+UID:2026-12-18T17:25:00/Nürnberg - Osnabrück
+DESCRIPTION:Nürnberg - Osnabrück - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:World Darts Championship - PDC Darts - viaplay

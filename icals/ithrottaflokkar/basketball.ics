@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - basketball - ical
 BEGIN:VEVENT
-SUMMARY:Reykdælir - Fylkir - 2. deild karla - ap_kkitv_004_prod
-DTSTART:20261212T125000
-DTEND:20261212T135000
-DTSTAMP:20261212T125000Z
-UID:2026-12-12T12:50:00/Reykdælir - Fylkir
-DESCRIPTION:Reykdælir - Fylkir - 2. deild karla
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Haukar - Tindastóll - Bikarkeppni kvenna í körfubolta - ruv2
 DTSTART:20261212T135500
 DTEND:20261212T145500
@@ -18,53 +10,20 @@ UID:2026-12-12T13:55:00/Haukar - Tindastóll
 DESCRIPTION:Haukar - Tindastóll - Bikarkeppni kvenna í körfubolta
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Stjarnan - Þór Þorlákshöfn - VÍS bikar kvenna - ap_kkitv_011
- _prod
-DTSTART:20261212T150500
-DTEND:20261212T160500
-DTSTAMP:20261212T150500Z
-UID:2026-12-12T15:05:00/Stjarnan - Þór Þorlákshöfn
-DESCRIPTION:Stjarnan - Þór Þorlákshöfn - VÍS bikar kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KR - Selfoss - VÍS bikar kvenna - ap_kkitv_012_prod
-DTSTART:20261212T155000
-DTEND:20261212T165000
-DTSTAMP:20261212T155000Z
-UID:2026-12-12T15:50:00/KR - Selfoss
-DESCRIPTION:KR - Selfoss - VÍS bikar kvenna
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Njarðvík - Valur - Bikarkeppni kvenna í körfubolta - ruv
-DTSTART:20261212T155538
-DTEND:20261212T165538
-DTSTAMP:20261212T155538Z
-UID:2026-12-12T15:55:38/Njarðvík - Valur
+DTSTART:20261212T155500
+DTEND:20261212T165500
+DTSTAMP:20261212T155500Z
+UID:2026-12-12T15:55:00/Njarðvík - Valur
 DESCRIPTION:Njarðvík - Valur - Bikarkeppni kvenna í körfubolta
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Keflavík - Fjölnir - VÍS bikar kvenna - ap_kkitv_015_prod
-DTSTART:20261212T165000
-DTEND:20261212T175000
-DTSTAMP:20261212T165000Z
-UID:2026-12-12T16:50:00/Keflavík - Fjölnir
-DESCRIPTION:Keflavík - Fjölnir - VÍS bikar kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ÍR - Grindavík - VÍS bikar kvenna - ap_kkitv_001_prod
-DTSTART:20261212T190500
-DTEND:20261212T200500
-DTSTAMP:20261212T190500Z
-UID:2026-12-12T19:05:00/ÍR - Grindavík
-DESCRIPTION:ÍR - Grindavík - VÍS bikar kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Þór Akureyri - Ármann - VÍS bikar kvenna - ap_kkitv_003_prod
-DTSTART:20261213T175000
-DTEND:20261213T185000
-DTSTAMP:20261213T175000Z
-UID:2026-12-13T17:50:00/Þór Akureyri - Ármann
-DESCRIPTION:Þór Akureyri - Ármann - VÍS bikar kvenna
+SUMMARY:Knicks - Heat - NBA - livey
+DTSTART:20261213T013000
+DTEND:20261213T023000
+DTSTAMP:20261213T013000Z
+UID:2026-12-13T01:30:00/Knicks - Heat
+DESCRIPTION:Knicks - Heat - NBA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Laugdælir - Ármann - VÍS bikar karla - ap_kkitv_002_prod
@@ -75,12 +34,12 @@ UID:2026-12-13T17:50:00/Laugdælir - Ármann
 DESCRIPTION:Laugdælir - Ármann - VÍS bikar karla
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Haukar - Vængir Júpíters - 2. deild karla - ap_kkitv_001_prod
+SUMMARY:Þór Akureyri - Ármann - VÍS bikar kvenna - ap_kkitv_003_prod
 DTSTART:20261213T175000
 DTEND:20261213T185000
 DTSTAMP:20261213T175000Z
-UID:2026-12-13T17:50:00/Haukar - Vængir Júpíters
-DESCRIPTION:Haukar - Vængir Júpíters - 2. deild karla
+UID:2026-12-13T17:50:00/Þór Akureyri - Ármann
+DESCRIPTION:Þór Akureyri - Ármann - VÍS bikar kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hamar - Álftanes - VÍS bikar karla - ap_kkitv_005_prod
@@ -89,6 +48,14 @@ DTEND:20261213T185000
 DTSTAMP:20261213T175000Z
 UID:2026-12-13T17:50:00/Hamar - Álftanes
 DESCRIPTION:Hamar - Álftanes - VÍS bikar karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Haukar - Vængir Júpíters - 2. deild karla - ap_kkitv_001_prod
+DTSTART:20261213T175000
+DTEND:20261213T185000
+DTSTAMP:20261213T175000Z
+UID:2026-12-13T17:50:00/Haukar - Vængir Júpíters
+DESCRIPTION:Haukar - Vængir Júpíters - 2. deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Höttur - Keflavík - VÍS bikar karla - ap_kkitv_007_prod
@@ -105,6 +72,14 @@ DTEND:20261213T201000
 DTSTAMP:20261213T191000Z
 UID:2026-12-13T19:10:00/ÍR - KR
 DESCRIPTION:ÍR - KR - Bikarkeppni karla í körfubolta
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Raptors - Thunder - NBA - livey
+DTSTART:20261213T203000
+DTEND:20261213T213000
+DTSTAMP:20261213T203000Z
+UID:2026-12-13T20:30:00/Raptors - Thunder
+DESCRIPTION:Raptors - Thunder - NBA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Snæfell - Aþena - VÍS bikar karla - ap_kkitv_001_prod
@@ -139,12 +114,12 @@ UID:2026-12-14T19:25:00/Tindastóll - Stjarnan
 DESCRIPTION:Tindastóll - Stjarnan - Bikarkeppni karla í körfubolta
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Grindavík - Ármann - Bónus deild kvenna - synsportisland2
+SUMMARY:Fjölnir - Haukar - Bónus deild kvenna - synsportisland3
 DTSTART:20261215T190500
 DTEND:20261215T200500
 DTSTAMP:20261215T190500Z
-UID:2026-12-15T19:05:00/Grindavík - Ármann
-DESCRIPTION:Grindavík - Ármann - Bónus deild kvenna
+UID:2026-12-15T19:05:00/Fjölnir - Haukar
+DESCRIPTION:Fjölnir - Haukar - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Njarðvík - Valur - Bónus deild kvenna - synsportisland
@@ -155,12 +130,12 @@ UID:2026-12-15T19:05:00/Njarðvík - Valur
 DESCRIPTION:Njarðvík - Valur - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fjölnir - Haukar - Bónus deild kvenna - synsportisland3
+SUMMARY:Grindavík - Ármann - Bónus deild kvenna - synsportisland2
 DTSTART:20261215T190500
 DTEND:20261215T200500
 DTSTAMP:20261215T190500Z
-UID:2026-12-15T19:05:00/Fjölnir - Haukar
-DESCRIPTION:Fjölnir - Haukar - Bónus deild kvenna
+UID:2026-12-15T19:05:00/Grindavík - Ármann
+DESCRIPTION:Grindavík - Ármann - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Körfuboltakvöld Extra - Bónus deild karla - synsportisland
@@ -213,22 +188,6 @@ UID:2026-12-17T02:30:00/Minnesota Timberwolves - Los Angeles Lakers
 DESCRIPTION:Minnesota Timberwolves - Los Angeles Lakers - NBA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ármann - Höttur - Bónus deild karla - synsportisland5
-DTSTART:20261217T190500
-DTEND:20261217T200500
-DTSTAMP:20261217T190500Z
-UID:2026-12-17T19:05:00/Ármann - Höttur
-DESCRIPTION:Ármann - Höttur - Bónus deild karla
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Njarðvík - ÍR - Bónus deild karla - synsportisland4
-DTSTART:20261217T190500
-DTEND:20261217T200500
-DTSTAMP:20261217T190500Z
-UID:2026-12-17T19:05:00/Njarðvík - ÍR
-DESCRIPTION:Njarðvík - ÍR - Bónus deild karla
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sindri - Álftanes - Bónus deild karla - synsportisland3
 DTSTART:20261217T190500
 DTEND:20261217T200500
@@ -243,6 +202,22 @@ DTEND:20261217T200500
 DTSTAMP:20261217T190500Z
 UID:2026-12-17T19:05:00/Stjarnan - KR
 DESCRIPTION:Stjarnan - KR - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ármann - Höttur - Bónus deild karla - synsportisland5
+DTSTART:20261217T190500
+DTEND:20261217T200500
+DTSTAMP:20261217T190500Z
+UID:2026-12-17T19:05:00/Ármann - Höttur
+DESCRIPTION:Ármann - Höttur - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Njarðvík - ÍR - Bónus deild karla - synsportisland4
+DTSTART:20261217T190500
+DTEND:20261217T200500
+DTSTAMP:20261217T190500Z
+UID:2026-12-17T19:05:00/Njarðvík - ÍR
+DESCRIPTION:Njarðvík - ÍR - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Skiptiborðið - Bónus deild karla - synsportisland
