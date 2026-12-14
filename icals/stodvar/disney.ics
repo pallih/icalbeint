@@ -2,38 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - disney - ical
 BEGIN:VEVENT
-SUMMARY:Levante - Alavés - LaLiga - disney
-DTSTART:20261212T130000
-DTEND:20261212T140000
-DTSTAMP:20261212T130000Z
-UID:2026-12-12T13:00:00/Levante - Alavés
-DESCRIPTION:Levante - Alavés - LaLiga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Villarreal - Rayo Vallecano - LaLiga - disney
-DTSTART:20261212T151500
-DTEND:20261212T161500
-DTSTAMP:20261212T151500Z
-UID:2026-12-12T15:15:00/Villarreal - Rayo Vallecano
-DESCRIPTION:Villarreal - Rayo Vallecano - LaLiga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Málaga - Barcelona - LaLiga - disney
-DTSTART:20261212T173000
-DTEND:20261212T183000
-DTSTAMP:20261212T173000Z
-UID:2026-12-12T17:30:00/Málaga - Barcelona
-DESCRIPTION:Málaga - Barcelona - LaLiga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Real Betis - Racing Santander - LaLiga - disney
-DTSTART:20261212T200000
-DTEND:20261212T210000
-DTSTAMP:20261212T200000Z
-UID:2026-12-12T20:00:00/Real Betis - Racing Santander
-DESCRIPTION:Real Betis - Racing Santander - LaLiga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Atlético Madrid - Valencia - LaLiga - disney
 DTSTART:20261213T130000
 DTEND:20261213T140000
@@ -74,12 +42,28 @@ UID:2026-12-14T20:00:00/Espanyol - Celta Vigo
 DESCRIPTION:Espanyol - Celta Vigo - LaLiga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HB Køge - Benfica - Meistaradeild kvenna - disney
+SUMMARY:Servette - Paris FC - Meistaradeild kvenna - disney
 DTSTART:20261216T200000
 DTEND:20261216T210000
 DTSTAMP:20261216T200000Z
-UID:2026-12-16T20:00:00/HB Køge - Benfica
-DESCRIPTION:HB Køge - Benfica - Meistaradeild kvenna
+UID:2026-12-16T20:00:00/Servette - Paris FC
+DESCRIPTION:Servette - Paris FC - Meistaradeild kvenna
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Roma - Real Madrid - Meistaradeild kvenna - disney
+DTSTART:20261216T200000
+DTEND:20261216T210000
+DTSTAMP:20261216T200000Z
+UID:2026-12-16T20:00:00/Roma - Real Madrid
+DESCRIPTION:Roma - Real Madrid - Meistaradeild kvenna
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Paris Saint-Germain - Juventus - Meistaradeild kvenna - disney
+DTSTART:20261216T200000
+DTEND:20261216T210000
+DTSTAMP:20261216T200000Z
+UID:2026-12-16T20:00:00/Paris Saint-Germain - Juventus
+DESCRIPTION:Paris Saint-Germain - Juventus - Meistaradeild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Oud-Heverlee Leuven - Chelsea - Meistaradeild kvenna - disney
@@ -114,36 +98,20 @@ UID:2026-12-16T20:00:00/Internazionale - Arsenal
 DESCRIPTION:Internazionale - Arsenal - Meistaradeild kvenna
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:HB Køge - Benfica - Meistaradeild kvenna - disney
+DTSTART:20261216T200000
+DTEND:20261216T210000
+DTSTAMP:20261216T200000Z
+UID:2026-12-16T20:00:00/HB Køge - Benfica
+DESCRIPTION:HB Køge - Benfica - Meistaradeild kvenna
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bayern Munich - Barcelona - Meistaradeild kvenna - disney
 DTSTART:20261216T200000
 DTEND:20261216T210000
 DTSTAMP:20261216T200000Z
 UID:2026-12-16T20:00:00/Bayern Munich - Barcelona
 DESCRIPTION:Bayern Munich - Barcelona - Meistaradeild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Servette - Paris FC - Meistaradeild kvenna - disney
-DTSTART:20261216T200000
-DTEND:20261216T210000
-DTSTAMP:20261216T200000Z
-UID:2026-12-16T20:00:00/Servette - Paris FC
-DESCRIPTION:Servette - Paris FC - Meistaradeild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Roma - Real Madrid - Meistaradeild kvenna - disney
-DTSTART:20261216T200000
-DTEND:20261216T210000
-DTSTAMP:20261216T200000Z
-UID:2026-12-16T20:00:00/Roma - Real Madrid
-DESCRIPTION:Roma - Real Madrid - Meistaradeild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Paris Saint-Germain - Juventus - Meistaradeild kvenna - disney
-DTSTART:20261216T200000
-DTEND:20261216T210000
-DTSTAMP:20261216T200000Z
-UID:2026-12-16T20:00:00/Paris Saint-Germain - Juventus
-DESCRIPTION:Paris Saint-Germain - Juventus - Meistaradeild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Boston Celtics - Washington Wizards - NBA - disney
@@ -160,5 +128,37 @@ DTEND:20261217T033000
 DTSTAMP:20261217T023000Z
 UID:2026-12-17T02:30:00/Minnesota Timberwolves - Los Angeles Lakers
 DESCRIPTION:Minnesota Timberwolves - Los Angeles Lakers - NBA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sevilla - Racing Santander - LaLiga - disney
+DTSTART:20261219T130000
+DTEND:20261219T140000
+DTSTAMP:20261219T130000Z
+UID:2026-12-19T13:00:00/Sevilla - Racing Santander
+DESCRIPTION:Sevilla - Racing Santander - LaLiga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Valencia - Espanyol - LaLiga - disney
+DTSTART:20261219T151500
+DTEND:20261219T161500
+DTSTAMP:20261219T151500Z
+UID:2026-12-19T15:15:00/Valencia - Espanyol
+DESCRIPTION:Valencia - Espanyol - LaLiga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Osasuna - Villarreal - LaLiga - disney
+DTSTART:20261219T173000
+DTEND:20261219T183000
+DTSTAMP:20261219T173000Z
+UID:2026-12-19T17:30:00/Osasuna - Villarreal
+DESCRIPTION:Osasuna - Villarreal - LaLiga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Barcelona - Real Sociedad - LaLiga - disney
+DTSTART:20261219T200000
+DTEND:20261219T210000
+DTSTAMP:20261219T200000Z
+UID:2026-12-19T20:00:00/Barcelona - Real Sociedad
+DESCRIPTION:Barcelona - Real Sociedad - LaLiga
 END:VEVENT
 END:VCALENDAR

@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - Frauen-Bundesliga - ical
 BEGIN:VEVENT
-SUMMARY:Werder Bremen - Frankfurt - Frauen-Bundesliga - viaplay
-DTSTART:20261212T105500
-DTEND:20261212T115500
-DTSTAMP:20261212T105500Z
-UID:2026-12-12T10:55:00/Werder Bremen - Frankfurt
-DESCRIPTION:Werder Bremen - Frankfurt - Frauen-Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Freiburg - Wolfsburg - Frauen-Bundesliga - viaplay
 DTSTART:20261213T145500
 DTEND:20261213T155500
@@ -32,5 +24,13 @@ DTEND:20261218T182500
 DTSTAMP:20261218T172500Z
 UID:2026-12-18T17:25:00/Frankfurt - Freiburg
 DESCRIPTION:Frankfurt - Freiburg - Frauen-Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Köln - Stuttgart - Frauen-Bundesliga - viaplay
+DTSTART:20261219T105500
+DTEND:20261219T115500
+DTSTAMP:20261219T105500Z
+UID:2026-12-19T10:55:00/Köln - Stuttgart
+DESCRIPTION:Köln - Stuttgart - Frauen-Bundesliga
 END:VEVENT
 END:VCALENDAR
