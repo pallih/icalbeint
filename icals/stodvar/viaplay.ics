@@ -2,62 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - viaplay - ical
 BEGIN:VEVENT
-SUMMARY:World Darts Championship - PDC Darts - viaplay
-DTSTART:20261218T123000
-DTEND:20261218T133000
-DTSTAMP:20261218T123000Z
-UID:2026-12-18T12:30:00/World Darts Championship
-DESCRIPTION:World Darts Championship - PDC Darts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Frankfurt - Freiburg - Frauen-Bundesliga - viaplay
-DTSTART:20261218T172500
-DTEND:20261218T182500
-DTSTAMP:20261218T172500Z
-UID:2026-12-18T17:25:00/Frankfurt - Freiburg
-DESCRIPTION:Frankfurt - Freiburg - Frauen-Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nürnberg - Osnabrück - 2. Bundesliga - viaplay
-DTSTART:20261218T172500
-DTEND:20261218T182500
-DTSTAMP:20261218T172500Z
-UID:2026-12-18T17:25:00/Nürnberg - Osnabrück
-DESCRIPTION:Nürnberg - Osnabrück - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Energie Cottbus - Holstein Kiel - 2. Bundesliga - viaplay
-DTSTART:20261218T172500
-DTEND:20261218T182500
-DTSTAMP:20261218T172500Z
-UID:2026-12-18T17:25:00/Energie Cottbus - Holstein Kiel
-DESCRIPTION:Energie Cottbus - Holstein Kiel - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:World Darts Championship - PDC Darts - viaplay
-DTSTART:20261218T190000
-DTEND:20261218T200000
-DTSTAMP:20261218T190000Z
-UID:2026-12-18T19:00:00/World Darts Championship
-DESCRIPTION:World Darts Championship - PDC Darts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bayern München - Werder Bremen - Bundesliga - viaplay
-DTSTART:20261218T192000
-DTEND:20261218T202000
-DTSTAMP:20261218T192000Z
-UID:2026-12-18T19:20:00/Bayern München - Werder Bremen
-DESCRIPTION:Bayern München - Werder Bremen - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:West Brom - Sheffield United - Championship - viaplay
-DTSTART:20261218T195000
-DTEND:20261218T205000
-DTSTAMP:20261218T195000Z
-UID:2026-12-18T19:50:00/West Brom - Sheffield United
-DESCRIPTION:West Brom - Sheffield United - Championship
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Köln - Stuttgart - Frauen-Bundesliga - viaplay
 DTSTART:20261219T105500
 DTEND:20261219T115500
@@ -74,20 +18,20 @@ UID:2026-12-19T11:55:00/St. Pauli - Hertha Berlin
 DESCRIPTION:St. Pauli - Hertha Berlin - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wolfsburg - Arminia Bielefeld - 2. Bundesliga - viaplay
-DTSTART:20261219T115500
-DTEND:20261219T125500
-DTSTAMP:20261219T115500Z
-UID:2026-12-19T11:55:00/Wolfsburg - Arminia Bielefeld
-DESCRIPTION:Wolfsburg - Arminia Bielefeld - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Karlsruher - Dynamo Dresden - 2. Bundesliga - viaplay
 DTSTART:20261219T115500
 DTEND:20261219T125500
 DTSTAMP:20261219T115500Z
 UID:2026-12-19T11:55:00/Karlsruher - Dynamo Dresden
 DESCRIPTION:Karlsruher - Dynamo Dresden - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wolfsburg - Arminia Bielefeld - 2. Bundesliga - viaplay
+DTSTART:20261219T115500
+DTEND:20261219T125500
+DTSTAMP:20261219T115500Z
+UID:2026-12-19T11:55:00/Wolfsburg - Arminia Bielefeld
+DESCRIPTION:Wolfsburg - Arminia Bielefeld - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Watford - Bolton - Championship - viaplay
@@ -98,20 +42,12 @@ UID:2026-12-19T12:20:00/Watford - Bolton
 DESCRIPTION:Watford - Bolton - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Millwall - Charlton - Championship - viaplay
+SUMMARY:Swansea - Preston - Championship - viaplay
 DTSTART:20261219T122000
 DTEND:20261219T132000
 DTSTAMP:20261219T122000Z
-UID:2026-12-19T12:20:00/Millwall - Charlton
-DESCRIPTION:Millwall - Charlton - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bristol City - Cardiff - Championship - viaplay
-DTSTART:20261219T122000
-DTEND:20261219T132000
-DTSTAMP:20261219T122000Z
-UID:2026-12-19T12:20:00/Bristol City - Cardiff
-DESCRIPTION:Bristol City - Cardiff - Championship
+UID:2026-12-19T12:20:00/Swansea - Preston
+DESCRIPTION:Swansea - Preston - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Birmingham - West Ham - Championship - viaplay
@@ -122,12 +58,20 @@ UID:2026-12-19T12:20:00/Birmingham - West Ham
 DESCRIPTION:Birmingham - West Ham - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Swansea - Preston - Championship - viaplay
+SUMMARY:Bristol City - Cardiff - Championship - viaplay
 DTSTART:20261219T122000
 DTEND:20261219T132000
 DTSTAMP:20261219T122000Z
-UID:2026-12-19T12:20:00/Swansea - Preston
-DESCRIPTION:Swansea - Preston - Championship
+UID:2026-12-19T12:20:00/Bristol City - Cardiff
+DESCRIPTION:Bristol City - Cardiff - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Millwall - Charlton - Championship - viaplay
+DTSTART:20261219T122000
+DTEND:20261219T132000
+DTSTAMP:20261219T122000Z
+UID:2026-12-19T12:20:00/Millwall - Charlton
+DESCRIPTION:Millwall - Charlton - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:World Darts Championship - PDC Darts - viaplay
@@ -144,6 +88,14 @@ DTEND:20261219T151000
 DTSTAMP:20261219T141000Z
 UID:2026-12-19T14:10:00/Brynäs - Färjestad
 DESCRIPTION:Brynäs - Färjestad - SHL
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elversberg - HSV - Bundesliga - viaplay
+DTSTART:20261219T142000
+DTEND:20261219T152000
+DTSTAMP:20261219T142000Z
+UID:2026-12-19T14:20:00/Elversberg - HSV
+DESCRIPTION:Elversberg - HSV - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Leverkusen - Frankfurt - Bundesliga - viaplay
@@ -176,14 +128,6 @@ DTEND:20261219T152000
 DTSTAMP:20261219T142000Z
 UID:2026-12-19T14:20:00/Augsburg - Paderborn
 DESCRIPTION:Augsburg - Paderborn - Bundesliga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elversberg - HSV - Bundesliga - viaplay
-DTSTART:20261219T142000
-DTEND:20261219T152000
-DTSTAMP:20261219T142000Z
-UID:2026-12-19T14:20:00/Elversberg - HSV
-DESCRIPTION:Elversberg - HSV - Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wrexham - QPR - Championship - viaplay
@@ -274,20 +218,20 @@ UID:2026-12-20T12:25:00/Darmstadt - Greuther Fürth
 DESCRIPTION:Darmstadt - Greuther Fürth - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heidenheim - Braunschweig - 2. Bundesliga - viaplay
-DTSTART:20261220T122500
-DTEND:20261220T132500
-DTSTAMP:20261220T122500Z
-UID:2026-12-20T12:25:00/Heidenheim - Braunschweig
-DESCRIPTION:Heidenheim - Braunschweig - 2. Bundesliga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hannover - Kaiserslautern - 2. Bundesliga - viaplay
 DTSTART:20261220T122500
 DTEND:20261220T132500
 DTSTAMP:20261220T122500Z
 UID:2026-12-20T12:25:00/Hannover - Kaiserslautern
 DESCRIPTION:Hannover - Kaiserslautern - 2. Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Heidenheim - Braunschweig - 2. Bundesliga - viaplay
+DTSTART:20261220T122500
+DTEND:20261220T132500
+DTSTAMP:20261220T122500Z
+UID:2026-12-20T12:25:00/Heidenheim - Braunschweig
+DESCRIPTION:Heidenheim - Braunschweig - 2. Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:World Darts Championship - PDC Darts - viaplay
@@ -400,6 +344,14 @@ DTEND:20261222T120000
 DTSTAMP:20261222T110000Z
 UID:2026-12-22T11:00:00/Championship League Snooker
 DESCRIPTION:Championship League Snooker - Snóker
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Darts Championship - PDC Darts - viaplay
+DTSTART:20261222T123000
+DTEND:20261222T133000
+DTSTAMP:20261222T123000Z
+UID:2026-12-22T12:30:00/World Darts Championship
+DESCRIPTION:World Darts Championship - PDC Darts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Championship League Snooker - Snóker - viaplay
