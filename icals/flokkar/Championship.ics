@@ -2,20 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - Championship - ical
 BEGIN:VEVENT
-SUMMARY:Bolton - Burnley - Championship - viaplay
-DTSTART:20261226T122000
-DTEND:20261226T132000
-DTSTAMP:20261226T122000Z
-UID:2026-12-26T12:20:00/Bolton - Burnley
-DESCRIPTION:Bolton - Burnley - Championship
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sheffield United - Middlesbrough - Championship - viaplay
 DTSTART:20261226T122000
 DTEND:20261226T132000
 DTSTAMP:20261226T122000Z
 UID:2026-12-26T12:20:00/Sheffield United - Middlesbrough
 DESCRIPTION:Sheffield United - Middlesbrough - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bolton - Burnley - Championship - viaplay
+DTSTART:20261226T122000
+DTEND:20261226T132000
+DTSTAMP:20261226T122000Z
+UID:2026-12-26T12:20:00/Bolton - Burnley
+DESCRIPTION:Bolton - Burnley - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blackburn - Birmingham - Championship - viaplay
@@ -26,52 +26,20 @@ UID:2026-12-26T14:50:00/Blackburn - Birmingham
 DESCRIPTION:Blackburn - Birmingham - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cardiff - Millwall - Championship - viaplay
+SUMMARY:Wolverhampton - Swansea - Championship - viaplay
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Cardiff - Millwall
-DESCRIPTION:Cardiff - Millwall - Championship
+UID:2026-12-26T14:50:00/Wolverhampton - Swansea
+DESCRIPTION:Wolverhampton - Swansea - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Charlton - Southampton - Championship - viaplay
+SUMMARY:West Ham - Norwich - Championship - viaplay
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Charlton - Southampton
-DESCRIPTION:Charlton - Southampton - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lincoln - West Brom - Championship - viaplay
-DTSTART:20261226T145000
-DTEND:20261226T155000
-DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Lincoln - West Brom
-DESCRIPTION:Lincoln - West Brom - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Portsmouth - Watford - Championship - viaplay
-DTSTART:20261226T145000
-DTEND:20261226T155000
-DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Portsmouth - Watford
-DESCRIPTION:Portsmouth - Watford - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Preston - Derby - Championship - viaplay
-DTSTART:20261226T145000
-DTEND:20261226T155000
-DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Preston - Derby
-DESCRIPTION:Preston - Derby - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:QPR - Bristol City - Championship - viaplay
-DTSTART:20261226T145000
-DTEND:20261226T155000
-DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/QPR - Bristol City
-DESCRIPTION:QPR - Bristol City - Championship
+UID:2026-12-26T14:50:00/West Ham - Norwich
+DESCRIPTION:West Ham - Norwich - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Stoke - Wrexham - Championship - viaplay
@@ -82,11 +50,51 @@ UID:2026-12-26T14:50:00/Stoke - Wrexham
 DESCRIPTION:Stoke - Wrexham - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:West Ham - Norwich - Championship - viaplay
+SUMMARY:QPR - Bristol City - Championship - viaplay
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/West Ham - Norwich
-DESCRIPTION:West Ham - Norwich - Championship
+UID:2026-12-26T14:50:00/QPR - Bristol City
+DESCRIPTION:QPR - Bristol City - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Preston - Derby - Championship - viaplay
+DTSTART:20261226T145000
+DTEND:20261226T155000
+DTSTAMP:20261226T145000Z
+UID:2026-12-26T14:50:00/Preston - Derby
+DESCRIPTION:Preston - Derby - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Portsmouth - Watford - Championship - viaplay
+DTSTART:20261226T145000
+DTEND:20261226T155000
+DTSTAMP:20261226T145000Z
+UID:2026-12-26T14:50:00/Portsmouth - Watford
+DESCRIPTION:Portsmouth - Watford - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lincoln - West Brom - Championship - viaplay
+DTSTART:20261226T145000
+DTEND:20261226T155000
+DTSTAMP:20261226T145000Z
+UID:2026-12-26T14:50:00/Lincoln - West Brom
+DESCRIPTION:Lincoln - West Brom - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Charlton - Southampton - Championship - viaplay
+DTSTART:20261226T145000
+DTEND:20261226T155000
+DTSTAMP:20261226T145000Z
+UID:2026-12-26T14:50:00/Charlton - Southampton
+DESCRIPTION:Charlton - Southampton - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cardiff - Millwall - Championship - viaplay
+DTSTART:20261226T145000
+DTEND:20261226T155000
+DTSTAMP:20261226T145000Z
+UID:2026-12-26T14:50:00/Cardiff - Millwall
+DESCRIPTION:Cardiff - Millwall - Championship
 END:VEVENT
 END:VCALENDAR
