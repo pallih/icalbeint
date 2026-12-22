@@ -2,28 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - football - ical
 BEGIN:VEVENT
-SUMMARY:Wolfsburg - Union Berlin - Frauen-Bundesliga - viaplay
-DTSTART:20261221T165500
-DTEND:20261221T175500
-DTSTAMP:20261221T165500Z
-UID:2026-12-21T16:55:00/Wolfsburg - Union Berlin
-DESCRIPTION:Wolfsburg - Union Berlin - Frauen-Bundesliga
+SUMMARY:Inter Milan - Lazio - Serie A - livey
+DTSTART:20261222T200000
+DTEND:20261222T210000
+DTSTAMP:20261222T200000Z
+UID:2026-12-22T20:00:00/Inter Milan - Lazio
+DESCRIPTION:Inter Milan - Lazio - Serie A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Chelsea - Aston Villa - Premier League - synsport
-DTSTART:20261221T194000
-DTEND:20261221T204000
-DTSTAMP:20261221T194000Z
-UID:2026-12-21T19:40:00/Chelsea - Aston Villa
-DESCRIPTION:Chelsea - Aston Villa - Premier League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Athletic Club - Real Betis - LaLiga - disney
-DTSTART:20261221T200000
-DTEND:20261221T210000
-DTSTAMP:20261221T200000Z
-UID:2026-12-21T20:00:00/Athletic Club - Real Betis
-DESCRIPTION:Athletic Club - Real Betis - LaLiga
+SUMMARY:Heimildarþættir - Íslandsmeistarar - synsportisland
+DTSTART:20261225T200000
+DTEND:20261225T210000
+DTSTAMP:20261225T200000Z
+UID:2026-12-25T20:00:00/Heimildarþættir
+DESCRIPTION:Heimildarþættir - Íslandsmeistarar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aston Villa - Leeds - Premier League - synsport
@@ -58,6 +50,14 @@ UID:2026-12-26T12:20:00/Bolton - Burnley
 DESCRIPTION:Bolton - Burnley - Championship
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Doc Zone - Premier League - synsport
+DTSTART:20261226T144000
+DTEND:20261226T154000
+DTSTAMP:20261226T144000Z
+UID:2026-12-26T14:40:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Tottenham - Bournemouth - Premier League - synsport2
 DTSTART:20261226T144000
 DTEND:20261226T154000
@@ -74,20 +74,12 @@ UID:2026-12-26T14:40:00/Everton - Sunderland
 DESCRIPTION:Everton - Sunderland - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Doc Zone - Premier League - synsport
-DTSTART:20261226T144000
-DTEND:20261226T154000
-DTSTAMP:20261226T144000Z
-UID:2026-12-26T14:40:00/Doc Zone
-DESCRIPTION:Doc Zone - Premier League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blackburn - Birmingham - Championship - viaplay
+SUMMARY:West Ham - Norwich - Championship - viaplay
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Blackburn - Birmingham
-DESCRIPTION:Blackburn - Birmingham - Championship
+UID:2026-12-26T14:50:00/West Ham - Norwich
+DESCRIPTION:West Ham - Norwich - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wolverhampton - Swansea - Championship - viaplay
@@ -96,14 +88,6 @@ DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
 UID:2026-12-26T14:50:00/Wolverhampton - Swansea
 DESCRIPTION:Wolverhampton - Swansea - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:West Ham - Norwich - Championship - viaplay
-DTSTART:20261226T145000
-DTEND:20261226T155000
-DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/West Ham - Norwich
-DESCRIPTION:West Ham - Norwich - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Stoke - Wrexham - Championship - viaplay
@@ -162,12 +146,20 @@ UID:2026-12-26T14:50:00/Cardiff - Millwall
 DESCRIPTION:Cardiff - Millwall - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Blackburn - Birmingham - EFL Championship - synsportviaplay
+SUMMARY:Blackburn - Birmingham - Championship - viaplay
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
 UID:2026-12-26T14:50:00/Blackburn - Birmingham
-DESCRIPTION:Blackburn - Birmingham - EFL Championship
+DESCRIPTION:Blackburn - Birmingham - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ipswich - Brentford - Premier League - synsport4
+DTSTART:20261226T145000
+DTEND:20261226T155000
+DTSTAMP:20261226T145000Z
+UID:2026-12-26T14:50:00/Ipswich - Brentford
+DESCRIPTION:Ipswich - Brentford - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fulham - Brighton - Premier League - synsport5
@@ -178,12 +170,12 @@ UID:2026-12-26T14:50:00/Fulham - Brighton
 DESCRIPTION:Fulham - Brighton - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ipswich - Brentford - Premier League - synsport4
+SUMMARY:Blackburn - Birmingham - EFL Championship - synsportviaplay
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Ipswich - Brentford
-DESCRIPTION:Ipswich - Brentford - Premier League
+UID:2026-12-26T14:50:00/Blackburn - Birmingham
+DESCRIPTION:Blackburn - Birmingham - EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Peterborough - Wycombe - League One - viaplay
@@ -208,6 +200,14 @@ DTEND:20261226T204000
 DTSTAMP:20261226T194000Z
 UID:2026-12-26T19:40:00/Newcastle - Man. City
 DESCRIPTION:Newcastle - Man. City - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Heimildarþættir - Íslandsmeistarar - synsportisland
+DTSTART:20261226T200000
+DTEND:20261226T210000
+DTSTAMP:20261226T200000Z
+UID:2026-12-26T20:00:00/Heimildarþættir
+DESCRIPTION:Heimildarþættir - Íslandsmeistarar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Laugardagsmörkin - Premier League - synsport
