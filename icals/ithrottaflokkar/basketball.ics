@@ -2,40 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - basketball - ical
 BEGIN:VEVENT
-SUMMARY:Haukar - Grindavík - Bónus deild kvenna - synsportisland
-DTSTART:20261222T190500
-DTEND:20261222T200500
-DTSTAMP:20261222T190500Z
-UID:2026-12-22T19:05:00/Haukar - Grindavík
-DESCRIPTION:Haukar - Grindavík - Bónus deild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ármann - Stjarnan - Bónus deild kvenna - synsportisland2
-DTSTART:20261222T190500
-DTEND:20261222T200500
-DTSTAMP:20261222T190500Z
-UID:2026-12-22T19:05:00/Ármann - Stjarnan
-DESCRIPTION:Ármann - Stjarnan - Bónus deild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bónus körfuboltakvöld kvenna - Bónus körfuboltakvöld kvenna 
- - synsportisland
-DTSTART:20261222T211500
-DTEND:20261222T221500
-DTSTAMP:20261222T211500Z
-UID:2026-12-22T21:15:00/Bónus körfuboltakvöld kvenna
-DESCRIPTION:Bónus körfuboltakvöld kvenna - Bónus körfuboltakvöld kve
- nna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Körfuboltakvöld Extra - Bónus deild karla - synsportisland3
-DTSTART:20261222T211500
-DTEND:20261222T221500
-DTSTAMP:20261222T211500Z
-UID:2026-12-22T21:15:00/Körfuboltakvöld Extra
-DESCRIPTION:Körfuboltakvöld Extra - Bónus deild karla
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:76ers - Rockets - NBA - amazon
 DTSTART:20261224T003000
 DTEND:20261224T013000
@@ -84,20 +50,20 @@ UID:2026-12-25T19:30:00/Boston Celtics - Miami Heat
 DESCRIPTION:Boston Celtics - Miami Heat - NBA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Los Angeles Lakers - Philadelphia 76ers - NBA - disney
-DTSTART:20261225T220000
-DTEND:20261225T230000
-DTSTAMP:20261225T220000Z
-UID:2026-12-25T22:00:00/Los Angeles Lakers - Philadelphia 76ers
-DESCRIPTION:Los Angeles Lakers - Philadelphia 76ers - NBA
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lakers - 76ers - NBA - livey
 DTSTART:20261225T220000
 DTEND:20261225T230000
 DTSTAMP:20261225T220000Z
 UID:2026-12-25T22:00:00/Lakers - 76ers
 DESCRIPTION:Lakers - 76ers - NBA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Los Angeles Lakers - Philadelphia 76ers - NBA - disney
+DTSTART:20261225T220000
+DTEND:20261225T230000
+DTSTAMP:20261225T220000Z
+UID:2026-12-25T22:00:00/Los Angeles Lakers - Philadelphia 76ers
+DESCRIPTION:Los Angeles Lakers - Philadelphia 76ers - NBA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minnesota Timberwolves - Oklahoma City Thunder - NBA - disney
@@ -116,12 +82,12 @@ UID:2026-12-26T03:30:00/Golden State Warriors - Denver Nuggets
 DESCRIPTION:Golden State Warriors - Denver Nuggets - NBA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heimildarþættir - Íslandsmeistarar - synsportisland
+SUMMARY:Íslandsmeistarar: Grindavík - Heimildarþættir - synsportisland
 DTSTART:20261227T200000
 DTEND:20261227T210000
 DTSTAMP:20261227T200000Z
-UID:2026-12-27T20:00:00/Heimildarþættir
-DESCRIPTION:Heimildarþættir - Íslandsmeistarar
+UID:2026-12-27T20:00:00/Íslandsmeistarar: Grindavík
+DESCRIPTION:Íslandsmeistarar: Grindavík - Heimildarþættir
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Álftanes - Stjarnan - Bónus deild karla - synsportisland
@@ -140,11 +106,37 @@ UID:2026-12-28T19:05:00/KR -  Valur
 DESCRIPTION:KR -  Valur - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heimildarþættir - Leiðin að titlinum - synsportisland
+SUMMARY:Leiðin að titlinum: Undanúrslit - fyrri hluti - Heimildarþætt
+ ir - synsportisland
 DTSTART:20261228T211000
 DTEND:20261228T221000
 DTSTAMP:20261228T211000Z
-UID:2026-12-28T21:10:00/Heimildarþættir
-DESCRIPTION:Heimildarþættir - Leiðin að titlinum
+UID:2026-12-28T21:10:00/Leiðin að titlinum: Undanúrslit - fyrri hluti
+DESCRIPTION:Leiðin að titlinum: Undanúrslit - fyrri hluti - Heimildarþ
+ ættir
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tindastóll - Grindavík - Bónus deild karla - synsportisland
+DTSTART:20261229T190500
+DTEND:20261229T200500
+DTSTAMP:20261229T190500Z
+UID:2026-12-29T19:05:00/Tindastóll - Grindavík
+DESCRIPTION:Tindastóll - Grindavík - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ÍR - Ármann - Bónus deild karla - synsportisland2
+DTSTART:20261229T190500
+DTEND:20261229T200500
+DTSTAMP:20261229T190500Z
+UID:2026-12-29T19:05:00/ÍR - Ármann
+DESCRIPTION:ÍR - Ármann - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Logi - Heimildarþættir - synsportisland
+DTSTART:20261229T211000
+DTEND:20261229T221000
+DTSTAMP:20261229T211000Z
+UID:2026-12-29T21:10:00/Logi
+DESCRIPTION:Logi - Heimildarþættir
 END:VEVENT
 END:VCALENDAR
