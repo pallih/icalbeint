@@ -19,14 +19,6 @@ UID:2026-12-26T12:10:00/Aston Villa - Leeds
 DESCRIPTION:Aston Villa - Leeds - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bolton - Burnley - Championship - viaplay
-DTSTART:20261226T122000
-DTEND:20261226T132000
-DTSTAMP:20261226T122000Z
-UID:2026-12-26T12:20:00/Bolton - Burnley
-DESCRIPTION:Bolton - Burnley - Championship
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sheffield United - Middlesbrough - Championship - viaplay
 DTSTART:20261226T122000
 DTEND:20261226T132000
@@ -35,20 +27,20 @@ UID:2026-12-26T12:20:00/Sheffield United - Middlesbrough
 DESCRIPTION:Sheffield United - Middlesbrough - Championship
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bolton - Burnley - Championship - viaplay
+DTSTART:20261226T122000
+DTEND:20261226T132000
+DTSTAMP:20261226T122000Z
+UID:2026-12-26T12:20:00/Bolton - Burnley
+DESCRIPTION:Bolton - Burnley - Championship
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bolton - Burnley - EFL Championship - synsportviaplay
 DTSTART:20261226T122000
 DTEND:20261226T132000
 DTSTAMP:20261226T122000Z
 UID:2026-12-26T12:20:00/Bolton - Burnley
 DESCRIPTION:Bolton - Burnley - EFL Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Everton - Sunderland - Premier League - synsport3
-DTSTART:20261226T144000
-DTEND:20261226T154000
-DTSTAMP:20261226T144000Z
-UID:2026-12-26T14:40:00/Everton - Sunderland
-DESCRIPTION:Everton - Sunderland - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Doc Zone - Premier League - synsport
@@ -67,12 +59,20 @@ UID:2026-12-26T14:40:00/Tottenham - Bournemouth
 DESCRIPTION:Tottenham - Bournemouth - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Blackburn - Birmingham - EFL Championship - synsportviaplay
+SUMMARY:Everton - Sunderland - Premier League - synsport3
+DTSTART:20261226T144000
+DTEND:20261226T154000
+DTSTAMP:20261226T144000Z
+UID:2026-12-26T14:40:00/Everton - Sunderland
+DESCRIPTION:Everton - Sunderland - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ipswich - Brentford - Premier League - synsport4
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Blackburn - Birmingham
-DESCRIPTION:Blackburn - Birmingham - EFL Championship
+UID:2026-12-26T14:50:00/Ipswich - Brentford
+DESCRIPTION:Ipswich - Brentford - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wolverhampton - Swansea - Championship - viaplay
@@ -155,20 +155,20 @@ UID:2026-12-26T14:50:00/Blackburn - Birmingham
 DESCRIPTION:Blackburn - Birmingham - Championship
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Blackburn - Birmingham - EFL Championship - synsportviaplay
+DTSTART:20261226T145000
+DTEND:20261226T155000
+DTSTAMP:20261226T145000Z
+UID:2026-12-26T14:50:00/Blackburn - Birmingham
+DESCRIPTION:Blackburn - Birmingham - EFL Championship
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fulham - Brighton - Premier League - synsport5
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
 UID:2026-12-26T14:50:00/Fulham - Brighton
 DESCRIPTION:Fulham - Brighton - Premier League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ipswich - Brentford - Premier League - synsport4
-DTSTART:20261226T145000
-DTEND:20261226T155000
-DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Ipswich - Brentford
-DESCRIPTION:Ipswich - Brentford - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Peterborough - Wycombe - League One - viaplay
@@ -252,14 +252,6 @@ UID:2026-12-29T17:50:00/Wrexham - Blackburn
 DESCRIPTION:Wrexham - Blackburn - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tottenham - Brighton - Premier League - synsport2
-DTSTART:20261229T191000
-DTEND:20261229T201000
-DTSTAMP:20261229T191000Z
-UID:2026-12-29T19:10:00/Tottenham - Brighton
-DESCRIPTION:Tottenham - Brighton - Premier League
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hull - Leeds - Premier League - synsport3
 DTSTART:20261229T191000
 DTEND:20261229T201000
@@ -268,52 +260,20 @@ UID:2026-12-29T19:10:00/Hull - Leeds
 DESCRIPTION:Hull - Leeds - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:West Brom - Preston - Championship - viaplay
-DTSTART:20261229T193500
-DTEND:20261229T203500
-DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/West Brom - Preston
-DESCRIPTION:West Brom - Preston - Championship
+SUMMARY:Tottenham - Brighton - Premier League - synsport2
+DTSTART:20261229T191000
+DTEND:20261229T201000
+DTSTAMP:20261229T191000Z
+UID:2026-12-29T19:10:00/Tottenham - Brighton
+DESCRIPTION:Tottenham - Brighton - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Norwich - Charlton - Championship - viaplay
+SUMMARY:Watford - Wolverhampton - Championship - viaplay
 DTSTART:20261229T193500
 DTEND:20261229T203500
 DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Norwich - Charlton
-DESCRIPTION:Norwich - Charlton - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Millwall - Portsmouth - Championship - viaplay
-DTSTART:20261229T193500
-DTEND:20261229T203500
-DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Millwall - Portsmouth
-DESCRIPTION:Millwall - Portsmouth - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Middlesbrough - Bolton - Championship - viaplay
-DTSTART:20261229T193500
-DTEND:20261229T203500
-DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Middlesbrough - Bolton
-DESCRIPTION:Middlesbrough - Bolton - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Derby - Sheffield United - Championship - viaplay
-DTSTART:20261229T193500
-DTEND:20261229T203500
-DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Derby - Sheffield United
-DESCRIPTION:Derby - Sheffield United - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Burnley - Lincoln - Championship - viaplay
-DTSTART:20261229T193500
-DTEND:20261229T203500
-DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Burnley - Lincoln
-DESCRIPTION:Burnley - Lincoln - Championship
+UID:2026-12-29T19:35:00/Watford - Wolverhampton
+DESCRIPTION:Watford - Wolverhampton - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Birmingham - Cardiff - Championship - viaplay
@@ -332,12 +292,52 @@ UID:2026-12-29T19:35:00/Bristol City - Stoke
 DESCRIPTION:Bristol City - Stoke - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Watford - Wolverhampton - Championship - viaplay
+SUMMARY:Burnley - Lincoln - Championship - viaplay
 DTSTART:20261229T193500
 DTEND:20261229T203500
 DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Watford - Wolverhampton
-DESCRIPTION:Watford - Wolverhampton - Championship
+UID:2026-12-29T19:35:00/Burnley - Lincoln
+DESCRIPTION:Burnley - Lincoln - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Derby - Sheffield United - Championship - viaplay
+DTSTART:20261229T193500
+DTEND:20261229T203500
+DTSTAMP:20261229T193500Z
+UID:2026-12-29T19:35:00/Derby - Sheffield United
+DESCRIPTION:Derby - Sheffield United - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Middlesbrough - Bolton - Championship - viaplay
+DTSTART:20261229T193500
+DTEND:20261229T203500
+DTSTAMP:20261229T193500Z
+UID:2026-12-29T19:35:00/Middlesbrough - Bolton
+DESCRIPTION:Middlesbrough - Bolton - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Millwall - Portsmouth - Championship - viaplay
+DTSTART:20261229T193500
+DTEND:20261229T203500
+DTSTAMP:20261229T193500Z
+UID:2026-12-29T19:35:00/Millwall - Portsmouth
+DESCRIPTION:Millwall - Portsmouth - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Norwich - Charlton - Championship - viaplay
+DTSTART:20261229T193500
+DTEND:20261229T203500
+DTSTAMP:20261229T193500Z
+UID:2026-12-29T19:35:00/Norwich - Charlton
+DESCRIPTION:Norwich - Charlton - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:West Brom - Preston - Championship - viaplay
+DTSTART:20261229T193500
+DTEND:20261229T203500
+DTSTAMP:20261229T193500Z
+UID:2026-12-29T19:35:00/West Brom - Preston
+DESCRIPTION:West Brom - Preston - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swansea - QPR - Championship - viaplay
@@ -370,5 +370,77 @@ DTEND:20261229T232000
 DTSTAMP:20261229T222000Z
 UID:2026-12-29T22:20:00/Þriðjudagsmörkin
 DESCRIPTION:Þriðjudagsmörkin - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Man. Utd. - Sunderland - Premier League - synsport3
+DTSTART:20261230T191000
+DTEND:20261230T201000
+DTSTAMP:20261230T191000Z
+UID:2026-12-30T19:10:00/Man. Utd. - Sunderland
+DESCRIPTION:Man. Utd. - Sunderland - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fulham - Arsenal - Premier League - synsport2
+DTSTART:20261230T191000
+DTEND:20261230T201000
+DTSTAMP:20261230T191000Z
+UID:2026-12-30T19:10:00/Fulham - Arsenal
+DESCRIPTION:Fulham - Arsenal - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Doc Zone - Premier League - synsport
+DTSTART:20261230T191500
+DTEND:20261230T201500
+DTSTAMP:20261230T191500Z
+UID:2026-12-30T19:15:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crystal Palace - Bournemouth - Premier League - synsport5
+DTSTART:20261230T192000
+DTEND:20261230T202000
+DTSTAMP:20261230T192000Z
+UID:2026-12-30T19:20:00/Crystal Palace - Bournemouth
+DESCRIPTION:Crystal Palace - Bournemouth - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Newcastle - Nott. Forest - Premier League - synsportisland3
+DTSTART:20261230T192000
+DTEND:20261230T202000
+DTSTAMP:20261230T192000Z
+UID:2026-12-30T19:20:00/Newcastle - Nott. Forest
+DESCRIPTION:Newcastle - Nott. Forest - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Coventry - Brentford - Premier League - synsport4
+DTSTART:20261230T192000
+DTEND:20261230T202000
+DTSTAMP:20261230T192000Z
+UID:2026-12-30T19:20:00/Coventry - Brentford
+DESCRIPTION:Coventry - Brentford - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aston Villa - Liverpool - Premier League - synsportisland4
+DTSTART:20261230T195500
+DTEND:20261230T205500
+DTSTAMP:20261230T195500Z
+UID:2026-12-30T19:55:00/Aston Villa - Liverpool
+DESCRIPTION:Aston Villa - Liverpool - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ipswich - Chelsea - Premier League - synsportisland5
+DTSTART:20261230T200500
+DTEND:20261230T210500
+DTSTAMP:20261230T200500Z
+UID:2026-12-30T20:05:00/Ipswich - Chelsea
+DESCRIPTION:Ipswich - Chelsea - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Miðvikudagsmessan - Premier League - synsport
+DTSTART:20261230T222000
+DTEND:20261230T232000
+DTSTAMP:20261230T222000Z
+UID:2026-12-30T22:20:00/Miðvikudagsmessan
+DESCRIPTION:Miðvikudagsmessan - Premier League
 END:VEVENT
 END:VCALENDAR
