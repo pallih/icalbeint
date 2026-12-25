@@ -2,35 +2,19 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - allt - ical
 BEGIN:VEVENT
-SUMMARY:2026 USGA Official Films Women's U.S. Open - USGA 2026 - synsport
-DTSTART:20261224T160000
-DTEND:20261224T170000
-DTSTAMP:20261224T160000Z
-UID:2026-12-24T16:00:00/2026 USGA Official Films Women's U.S. Open
-DESCRIPTION:2026 USGA Official Films Women's U.S. Open - USGA 2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:2026 USGA Official Films U.S. Open - USGA 2026 - synsport
-DTSTART:20261224T170000
-DTEND:20261224T180000
-DTSTAMP:20261224T170000Z
-UID:2026-12-24T17:00:00/2026 USGA Official Films U.S. Open
-DESCRIPTION:2026 USGA Official Films U.S. Open - USGA 2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Women - Superprestige - Heusden-Zolder - eurosport1
-DTSTART:20261225T123500
-DTEND:20261225T133500
-DTSTAMP:20261225T123500Z
-UID:2026-12-25T12:35:00/Women
+DTSTART:20261225T123700
+DTEND:20261225T133700
+DTSTAMP:20261225T123700Z
+UID:2026-12-25T12:37:00/Women
 DESCRIPTION:Women - Superprestige - Heusden-Zolder
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Men - Superprestige - Heusden-Zolder - eurosport1
-DTSTART:20261225T140500
-DTEND:20261225T150500
-DTSTAMP:20261225T140500Z
-UID:2026-12-25T14:05:00/Men
+DTSTART:20261225T142300
+DTEND:20261225T152300
+DTSTAMP:20261225T142300Z
+UID:2026-12-25T14:23:00/Men
 DESCRIPTION:Men - Superprestige - Heusden-Zolder
 END:VEVENT
 BEGIN:VEVENT
@@ -40,14 +24,6 @@ DTEND:20261225T180000
 DTSTAMP:20261225T170000Z
 UID:2026-12-25T17:00:00/New York Knicks - San Antonio Spurs
 DESCRIPTION:New York Knicks - San Antonio Spurs - NBA
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Knicks - Spurs - NBA - livey
-DTSTART:20261225T170000
-DTEND:20261225T180000
-DTSTAMP:20261225T170000Z
-UID:2026-12-25T17:00:00/Knicks - Spurs
-DESCRIPTION:Knicks - Spurs - NBA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Boston Celtics - Miami Heat - NBA - disney
@@ -75,20 +51,20 @@ UID:2026-12-25T20:00:00/Íslandsmeistarar: Víkingur R.
 DESCRIPTION:Íslandsmeistarar: Víkingur R. - Heimildarþættir
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lakers - 76ers - NBA - livey
-DTSTART:20261225T220000
-DTEND:20261225T230000
-DTSTAMP:20261225T220000Z
-UID:2026-12-25T22:00:00/Lakers - 76ers
-DESCRIPTION:Lakers - 76ers - NBA
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Los Angeles Lakers - Philadelphia 76ers - NBA - disney
 DTSTART:20261225T220000
 DTEND:20261225T230000
 DTSTAMP:20261225T220000Z
 UID:2026-12-25T22:00:00/Los Angeles Lakers - Philadelphia 76ers
 DESCRIPTION:Los Angeles Lakers - Philadelphia 76ers - NBA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lakers - 76ers - NBA - livey
+DTSTART:20261225T220000
+DTEND:20261225T230000
+DTSTAMP:20261225T220000Z
+UID:2026-12-25T22:00:00/Lakers - 76ers
+DESCRIPTION:Lakers - 76ers - NBA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minnesota Timberwolves - Oklahoma City Thunder - NBA - disney
@@ -139,20 +115,20 @@ UID:2026-12-26T12:20:00/Bolton - Burnley
 DESCRIPTION:Bolton - Burnley - EFL Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Women - World Cup - Gavere - eurosport1
+SUMMARY:Women - Cyclo-cross: World Cup - Gavere - eurosport1
 DTSTART:20261226T123000
 DTEND:20261226T133000
 DTSTAMP:20261226T123000Z
 UID:2026-12-26T12:30:00/Women
-DESCRIPTION:Women - World Cup - Gavere
+DESCRIPTION:Women - Cyclo-cross: World Cup - Gavere
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Men - World Cup - Gavere - eurosport1
+SUMMARY:Men - Cyclo-cross: World Cup - Gavere - eurosport1
 DTSTART:20261226T140000
 DTEND:20261226T150000
 DTSTAMP:20261226T140000Z
 UID:2026-12-26T14:00:00/Men
-DESCRIPTION:Men - World Cup - Gavere
+DESCRIPTION:Men - Cyclo-cross: World Cup - Gavere
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Skellefteå - Luleå - SHL - viaplay
@@ -163,12 +139,12 @@ UID:2026-12-26T14:10:00/Skellefteå - Luleå
 DESCRIPTION:Skellefteå - Luleå - SHL
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Doc Zone - Premier League - synsport
+SUMMARY:Everton - Sunderland - Premier League - synsport3
 DTSTART:20261226T144000
 DTEND:20261226T154000
 DTSTAMP:20261226T144000Z
-UID:2026-12-26T14:40:00/Doc Zone
-DESCRIPTION:Doc Zone - Premier League
+UID:2026-12-26T14:40:00/Everton - Sunderland
+DESCRIPTION:Everton - Sunderland - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tottenham - Bournemouth - Premier League - synsport2
@@ -179,20 +155,20 @@ UID:2026-12-26T14:40:00/Tottenham - Bournemouth
 DESCRIPTION:Tottenham - Bournemouth - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Everton - Sunderland - Premier League - synsport3
+SUMMARY:Doc Zone - Premier League - synsport
 DTSTART:20261226T144000
 DTEND:20261226T154000
 DTSTAMP:20261226T144000Z
-UID:2026-12-26T14:40:00/Everton - Sunderland
-DESCRIPTION:Everton - Sunderland - Premier League
+UID:2026-12-26T14:40:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ipswich - Brentford - Premier League - synsport4
+SUMMARY:Portsmouth - Watford - Championship - viaplay
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Ipswich - Brentford
-DESCRIPTION:Ipswich - Brentford - Premier League
+UID:2026-12-26T14:50:00/Portsmouth - Watford
+DESCRIPTION:Portsmouth - Watford - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wolverhampton - Swansea - Championship - viaplay
@@ -235,14 +211,6 @@ UID:2026-12-26T14:50:00/Preston - Derby
 DESCRIPTION:Preston - Derby - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Portsmouth - Watford - Championship - viaplay
-DTSTART:20261226T145000
-DTEND:20261226T155000
-DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Portsmouth - Watford
-DESCRIPTION:Portsmouth - Watford - Championship
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lincoln - West Brom - Championship - viaplay
 DTSTART:20261226T145000
 DTEND:20261226T155000
@@ -275,12 +243,12 @@ UID:2026-12-26T14:50:00/Blackburn - Birmingham
 DESCRIPTION:Blackburn - Birmingham - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Blackburn - Birmingham - EFL Championship - synsportviaplay
+SUMMARY:Ipswich - Brentford - Premier League - synsport4
 DTSTART:20261226T145000
 DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
-UID:2026-12-26T14:50:00/Blackburn - Birmingham
-DESCRIPTION:Blackburn - Birmingham - EFL Championship
+UID:2026-12-26T14:50:00/Ipswich - Brentford
+DESCRIPTION:Ipswich - Brentford - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fulham - Brighton - Premier League - synsport5
@@ -289,6 +257,14 @@ DTEND:20261226T155000
 DTSTAMP:20261226T145000Z
 UID:2026-12-26T14:50:00/Fulham - Brighton
 DESCRIPTION:Fulham - Brighton - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blackburn - Birmingham - EFL Championship - synsportviaplay
+DTSTART:20261226T145000
+DTEND:20261226T155000
+DTSTAMP:20261226T145000Z
+UID:2026-12-26T14:50:00/Blackburn - Birmingham
+DESCRIPTION:Blackburn - Birmingham - EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Peterborough - Wycombe - League One - viaplay
@@ -483,20 +459,20 @@ DESCRIPTION:Oberstdorf | Women's HS 137 | Qualifying - Heimsbikarinn í sk
  íðastökki
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:World Darts Championship - PDC Darts - viaplay
-DTSTART:20261228T123000
-DTEND:20261228T133000
-DTSTAMP:20261228T123000Z
-UID:2026-12-28T12:30:00/World Darts Championship
-DESCRIPTION:World Darts Championship - PDC Darts
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:World Darts Championship - Matchroom Darts - synsportviaplay
 DTSTART:20261228T123000
 DTEND:20261228T133000
 DTSTAMP:20261228T123000Z
 UID:2026-12-28T12:30:00/World Darts Championship
 DESCRIPTION:World Darts Championship - Matchroom Darts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Darts Championship - PDC Darts - viaplay
+DTSTART:20261228T123000
+DTEND:20261228T133000
+DTSTAMP:20261228T123000Z
+UID:2026-12-28T12:30:00/World Darts Championship
+DESCRIPTION:World Darts Championship - PDC Darts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Oberstdorf | Women's HS 137 - Heimsbikarinn í skíðastökki - eu
@@ -596,14 +572,6 @@ DESCRIPTION:Gosau - Women's Slalom - | Run 2 - Heimsbikarinn í alpagreinu
  m
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:World Darts Championship - PDC Darts - viaplay
-DTSTART:20261229T123000
-DTEND:20261229T133000
-DTSTAMP:20261229T123000Z
-UID:2026-12-29T12:30:00/World Darts Championship
-DESCRIPTION:World Darts Championship - PDC Darts
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:World Darts Championship - Matchroom Darts - synsportviaplay
 DTSTART:20261229T123000
 DTEND:20261229T133000
@@ -612,12 +580,20 @@ UID:2026-12-29T12:30:00/World Darts Championship
 DESCRIPTION:World Darts Championship - Matchroom Darts
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Women - Cyclo-cross: World Cup - Besancon - eurosport2
+SUMMARY:Women - World Cup - Besancon - eurosport2
 DTSTART:20261229T123000
 DTEND:20261229T133000
 DTSTAMP:20261229T123000Z
 UID:2026-12-29T12:30:00/Women
-DESCRIPTION:Women - Cyclo-cross: World Cup - Besancon
+DESCRIPTION:Women - World Cup - Besancon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Darts Championship - PDC Darts - viaplay
+DTSTART:20261229T123000
+DTEND:20261229T133000
+DTSTAMP:20261229T123000Z
+UID:2026-12-29T12:30:00/World Darts Championship
+DESCRIPTION:World Darts Championship - PDC Darts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Men - Cyclo-cross: World Cup - Besançon - eurosport2
@@ -701,28 +677,12 @@ UID:2026-12-29T19:35:00/Watford - Wolverhampton
 DESCRIPTION:Watford - Wolverhampton - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Birmingham - Cardiff - Championship - viaplay
+SUMMARY:Middlesbrough - Bolton - Championship - viaplay
 DTSTART:20261229T193500
 DTEND:20261229T203500
 DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Birmingham - Cardiff
-DESCRIPTION:Birmingham - Cardiff - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bristol City - Stoke - Championship - viaplay
-DTSTART:20261229T193500
-DTEND:20261229T203500
-DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Bristol City - Stoke
-DESCRIPTION:Bristol City - Stoke - Championship
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Burnley - Lincoln - Championship - viaplay
-DTSTART:20261229T193500
-DTEND:20261229T203500
-DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Burnley - Lincoln
-DESCRIPTION:Burnley - Lincoln - Championship
+UID:2026-12-29T19:35:00/Middlesbrough - Bolton
+DESCRIPTION:Middlesbrough - Bolton - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Derby - Sheffield United - Championship - viaplay
@@ -733,28 +693,28 @@ UID:2026-12-29T19:35:00/Derby - Sheffield United
 DESCRIPTION:Derby - Sheffield United - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Middlesbrough - Bolton - Championship - viaplay
+SUMMARY:Burnley - Lincoln - Championship - viaplay
 DTSTART:20261229T193500
 DTEND:20261229T203500
 DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Middlesbrough - Bolton
-DESCRIPTION:Middlesbrough - Bolton - Championship
+UID:2026-12-29T19:35:00/Burnley - Lincoln
+DESCRIPTION:Burnley - Lincoln - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Millwall - Portsmouth - Championship - viaplay
+SUMMARY:Bristol City - Stoke - Championship - viaplay
 DTSTART:20261229T193500
 DTEND:20261229T203500
 DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Millwall - Portsmouth
-DESCRIPTION:Millwall - Portsmouth - Championship
+UID:2026-12-29T19:35:00/Bristol City - Stoke
+DESCRIPTION:Bristol City - Stoke - Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Norwich - Charlton - Championship - viaplay
+SUMMARY:Birmingham - Cardiff - Championship - viaplay
 DTSTART:20261229T193500
 DTEND:20261229T203500
 DTSTAMP:20261229T193500Z
-UID:2026-12-29T19:35:00/Norwich - Charlton
-DESCRIPTION:Norwich - Charlton - Championship
+UID:2026-12-29T19:35:00/Birmingham - Cardiff
+DESCRIPTION:Birmingham - Cardiff - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:West Brom - Preston - Championship - viaplay
@@ -771,6 +731,22 @@ DTEND:20261229T203500
 DTSTAMP:20261229T193500Z
 UID:2026-12-29T19:35:00/Swansea - QPR
 DESCRIPTION:Swansea - QPR - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Norwich - Charlton - Championship - viaplay
+DTSTART:20261229T193500
+DTEND:20261229T203500
+DTSTAMP:20261229T193500Z
+UID:2026-12-29T19:35:00/Norwich - Charlton
+DESCRIPTION:Norwich - Charlton - Championship
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Millwall - Portsmouth - Championship - viaplay
+DTSTART:20261229T193500
+DTEND:20261229T203500
+DTSTAMP:20261229T193500Z
+UID:2026-12-29T19:35:00/Millwall - Portsmouth
+DESCRIPTION:Millwall - Portsmouth - Championship
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Íþróttamaður ársins 2026 - Íþróttamaður ársins - ruv
@@ -821,20 +797,20 @@ UID:2026-12-29T22:20:00/Þriðjudagsmörkin
 DESCRIPTION:Þriðjudagsmörkin - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:World Darts Championship - PDC Darts - viaplay
-DTSTART:20261230T123000
-DTEND:20261230T133000
-DTSTAMP:20261230T123000Z
-UID:2026-12-30T12:30:00/World Darts Championship
-DESCRIPTION:World Darts Championship - PDC Darts
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:World Darts Championship - Matchroom Darts - synsportviaplay
 DTSTART:20261230T123000
 DTEND:20261230T133000
 DTSTAMP:20261230T123000Z
 UID:2026-12-30T12:30:00/World Darts Championship
 DESCRIPTION:World Darts Championship - Matchroom Darts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Darts Championship - PDC Darts - viaplay
+DTSTART:20261230T123000
+DTEND:20261230T133000
+DTSTAMP:20261230T123000Z
+UID:2026-12-30T12:30:00/World Darts Championship
+DESCRIPTION:World Darts Championship - PDC Darts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Biathlon World Team Challenge 2026 - Viaplay Vinter - viaplay
@@ -885,20 +861,20 @@ UID:2026-12-30T19:00:00/World Darts Championship
 DESCRIPTION:World Darts Championship - Matchroom Darts
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Man. Utd. - Sunderland - Premier League - synsport3
-DTSTART:20261230T191000
-DTEND:20261230T201000
-DTSTAMP:20261230T191000Z
-UID:2026-12-30T19:10:00/Man. Utd. - Sunderland
-DESCRIPTION:Man. Utd. - Sunderland - Premier League
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fulham - Arsenal - Premier League - synsport2
 DTSTART:20261230T191000
 DTEND:20261230T201000
 DTSTAMP:20261230T191000Z
 UID:2026-12-30T19:10:00/Fulham - Arsenal
 DESCRIPTION:Fulham - Arsenal - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Man. Utd. - Sunderland - Premier League - synsport3
+DTSTART:20261230T191000
+DTEND:20261230T201000
+DTSTAMP:20261230T191000Z
+UID:2026-12-30T19:10:00/Man. Utd. - Sunderland
+DESCRIPTION:Man. Utd. - Sunderland - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Keflavík - Njarðvík - Bónus deild karla - synsportisland
@@ -915,14 +891,6 @@ DTEND:20261230T201500
 DTSTAMP:20261230T191500Z
 UID:2026-12-30T19:15:00/Doc Zone
 DESCRIPTION:Doc Zone - Premier League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Höttur - Sindri - Bónus deild karla - synsportisland2
-DTSTART:20261230T192000
-DTEND:20261230T202000
-DTSTAMP:20261230T192000Z
-UID:2026-12-30T19:20:00/Höttur - Sindri
-DESCRIPTION:Höttur - Sindri - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Crystal Palace - Bournemouth - Premier League - synsport5
@@ -949,6 +917,14 @@ UID:2026-12-30T19:20:00/Coventry - Brentford
 DESCRIPTION:Coventry - Brentford - Premier League
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Höttur - Sindri - Bónus deild karla - synsportisland2
+DTSTART:20261230T192000
+DTEND:20261230T202000
+DTSTAMP:20261230T192000Z
+UID:2026-12-30T19:20:00/Höttur - Sindri
+DESCRIPTION:Höttur - Sindri - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Aston Villa - Liverpool - Premier League - synsportisland4
 DTSTART:20261230T195500
 DTEND:20261230T205500
@@ -971,5 +947,62 @@ DTEND:20261230T232000
 DTSTAMP:20261230T222000Z
 UID:2026-12-30T22:20:00/Miðvikudagsmessan
 DESCRIPTION:Miðvikudagsmessan - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Garmisch-Partenkirchen | Women's HS 142 | Qualifying - Heimsbikari
+ nn í skíðastökki - eurosport1
+DTSTART:20261231T111000
+DTEND:20261231T121000
+DTSTAMP:20261231T111000Z
+UID:2026-12-31T11:10:00/Garmisch-Partenkirchen | Women's HS 142 | Qualifyi
+ ng
+DESCRIPTION:Garmisch-Partenkirchen | Women's HS 142 | Qualifying - Heimsbi
+ karinn í skíðastökki
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bónus körfuboltakvöld - Bónus körfuboltakvöld - synsportisla
+ nd
+DTSTART:20261231T120000
+DTEND:20261231T130000
+DTSTAMP:20261231T120000Z
+UID:2026-12-31T12:00:00/Bónus körfuboltakvöld
+DESCRIPTION:Bónus körfuboltakvöld - Bónus körfuboltakvöld
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Garmisch-Partenkirchen | Women's HS 142 - Heimsbikarinn í skíða
+ stökki - eurosport1
+DTSTART:20261231T124500
+DTEND:20261231T134500
+DTSTAMP:20261231T124500Z
+UID:2026-12-31T12:45:00/Garmisch-Partenkirchen | Women's HS 142
+DESCRIPTION:Garmisch-Partenkirchen | Women's HS 142 - Heimsbikarinn í sk
+ íðastökki
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Garmisch-Partenkirchen | Women's HS 142 | Qualifying - Heimsbikari
+ nn í skíðastökki - eurosport1
+DTSTART:20261231T151500
+DTEND:20261231T161500
+DTSTAMP:20261231T151500Z
+UID:2026-12-31T15:15:00/Garmisch-Partenkirchen | Women's HS 142 | Qualifyi
+ ng
+DESCRIPTION:Garmisch-Partenkirchen | Women's HS 142 | Qualifying - Heimsbi
+ karinn í skíðastökki
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sportsíldin 2026 - Sportsíldin 2026 - synsport
+DTSTART:20261231T160000
+DTEND:20261231T170000
+DTSTAMP:20261231T160000Z
+UID:2026-12-31T16:00:00/Sportsíldin 2026
+DESCRIPTION:Sportsíldin 2026 - Sportsíldin 2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Timberwolves - Nuggets - NBA - amazon
+DTSTART:20261231T210000
+DTEND:20261231T220000
+DTSTAMP:20261231T210000Z
+UID:2026-12-31T21:00:00/Timberwolves - Nuggets
+DESCRIPTION:Timberwolves - Nuggets - NBA
 END:VEVENT
 END:VCALENDAR
