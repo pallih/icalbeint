@@ -10,12 +10,12 @@ UID:2026-12-26T12:10:00/Aston Villa - Leeds
 DESCRIPTION:Aston Villa - Leeds - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Everton - Sunderland - Premier League - synsport3
+SUMMARY:Doc Zone - Premier League - synsport
 DTSTART:20261226T144000
 DTEND:20261226T154000
 DTSTAMP:20261226T144000Z
-UID:2026-12-26T14:40:00/Everton - Sunderland
-DESCRIPTION:Everton - Sunderland - Premier League
+UID:2026-12-26T14:40:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tottenham - Bournemouth - Premier League - synsport2
@@ -26,12 +26,12 @@ UID:2026-12-26T14:40:00/Tottenham - Bournemouth
 DESCRIPTION:Tottenham - Bournemouth - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Doc Zone - Premier League - synsport
+SUMMARY:Everton - Sunderland - Premier League - synsport3
 DTSTART:20261226T144000
 DTEND:20261226T154000
 DTSTAMP:20261226T144000Z
-UID:2026-12-26T14:40:00/Doc Zone
-DESCRIPTION:Doc Zone - Premier League
+UID:2026-12-26T14:40:00/Everton - Sunderland
+DESCRIPTION:Everton - Sunderland - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ipswich - Brentford - Premier League - synsport4
@@ -162,14 +162,6 @@ UID:2026-12-30T19:15:00/Doc Zone
 DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Crystal Palace - Bournemouth - Premier League - synsport5
-DTSTART:20261230T192000
-DTEND:20261230T202000
-DTSTAMP:20261230T192000Z
-UID:2026-12-30T19:20:00/Crystal Palace - Bournemouth
-DESCRIPTION:Crystal Palace - Bournemouth - Premier League
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Newcastle - Nott. Forest - Premier League - synsportisland3
 DTSTART:20261230T192000
 DTEND:20261230T202000
@@ -184,6 +176,14 @@ DTEND:20261230T202000
 DTSTAMP:20261230T192000Z
 UID:2026-12-30T19:20:00/Coventry - Brentford
 DESCRIPTION:Coventry - Brentford - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crystal Palace - Bournemouth - Premier League - synsport5
+DTSTART:20261230T192000
+DTEND:20261230T202000
+DTSTAMP:20261230T192000Z
+UID:2026-12-30T19:20:00/Crystal Palace - Bournemouth
+DESCRIPTION:Crystal Palace - Bournemouth - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aston Villa - Liverpool - Premier League - synsportisland4
@@ -208,5 +208,13 @@ DTEND:20261230T232000
 DTSTAMP:20261230T222000Z
 UID:2026-12-30T22:20:00/Miðvikudagsmessan
 DESCRIPTION:Miðvikudagsmessan - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Leeds - Everton - Premier League - synsport
+DTSTART:20270101T194000
+DTEND:20270101T204000
+DTSTAMP:20270101T194000Z
+UID:2027-01-01T19:40:00/Leeds - Everton
+DESCRIPTION:Leeds - Everton - Premier League
 END:VEVENT
 END:VCALENDAR

@@ -2,15 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - syn - ical
 BEGIN:VEVENT
-SUMMARY:Íslandsmeistarar: Víkingur R. - Heimildarþættir - synsportisla
- nd
-DTSTART:20261225T200000
-DTEND:20261225T210000
-DTSTAMP:20261225T200000Z
-UID:2026-12-25T20:00:00/Íslandsmeistarar: Víkingur R.
-DESCRIPTION:Íslandsmeistarar: Víkingur R. - Heimildarþættir
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Aston Villa - Leeds - Premier League - synsport
 DTSTART:20261226T121000
 DTEND:20261226T131000
@@ -27,12 +18,12 @@ UID:2026-12-26T12:20:00/Bolton - Burnley
 DESCRIPTION:Bolton - Burnley - EFL Championship
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Everton - Sunderland - Premier League - synsport3
+SUMMARY:Doc Zone - Premier League - synsport
 DTSTART:20261226T144000
 DTEND:20261226T154000
 DTSTAMP:20261226T144000Z
-UID:2026-12-26T14:40:00/Everton - Sunderland
-DESCRIPTION:Everton - Sunderland - Premier League
+UID:2026-12-26T14:40:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tottenham - Bournemouth - Premier League - synsport2
@@ -43,12 +34,12 @@ UID:2026-12-26T14:40:00/Tottenham - Bournemouth
 DESCRIPTION:Tottenham - Bournemouth - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Doc Zone - Premier League - synsport
+SUMMARY:Everton - Sunderland - Premier League - synsport3
 DTSTART:20261226T144000
 DTEND:20261226T154000
 DTSTAMP:20261226T144000Z
-UID:2026-12-26T14:40:00/Doc Zone
-DESCRIPTION:Doc Zone - Premier League
+UID:2026-12-26T14:40:00/Everton - Sunderland
+DESCRIPTION:Everton - Sunderland - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ipswich - Brentford - Premier League - synsport4
@@ -246,20 +237,20 @@ UID:2026-12-29T19:00:00/World Darts Championship
 DESCRIPTION:World Darts Championship - Matchroom Darts
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tindastóll - Grindavík - Bónus deild karla - synsportisland
-DTSTART:20261229T190500
-DTEND:20261229T200500
-DTSTAMP:20261229T190500Z
-UID:2026-12-29T19:05:00/Tindastóll - Grindavík
-DESCRIPTION:Tindastóll - Grindavík - Bónus deild karla
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ÍR - Ármann - Bónus deild karla - synsportisland2
 DTSTART:20261229T190500
 DTEND:20261229T200500
 DTSTAMP:20261229T190500Z
 UID:2026-12-29T19:05:00/ÍR - Ármann
 DESCRIPTION:ÍR - Ármann - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tindastóll - Grindavík - Bónus deild karla - synsportisland
+DTSTART:20261229T190500
+DTEND:20261229T200500
+DTSTAMP:20261229T190500Z
+UID:2026-12-29T19:05:00/Tindastóll - Grindavík
+DESCRIPTION:Tindastóll - Grindavík - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hull - Leeds - Premier League - synsport3
@@ -342,14 +333,6 @@ UID:2026-12-30T19:10:00/Man. Utd. - Sunderland
 DESCRIPTION:Man. Utd. - Sunderland - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Keflavík - Njarðvík - Bónus deild karla - synsportisland
-DTSTART:20261230T191500
-DTEND:20261230T201500
-DTSTAMP:20261230T191500Z
-UID:2026-12-30T19:15:00/Keflavík - Njarðvík
-DESCRIPTION:Keflavík - Njarðvík - Bónus deild karla
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Doc Zone - Premier League - synsport
 DTSTART:20261230T191500
 DTEND:20261230T201500
@@ -358,12 +341,12 @@ UID:2026-12-30T19:15:00/Doc Zone
 DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Crystal Palace - Bournemouth - Premier League - synsport5
-DTSTART:20261230T192000
-DTEND:20261230T202000
-DTSTAMP:20261230T192000Z
-UID:2026-12-30T19:20:00/Crystal Palace - Bournemouth
-DESCRIPTION:Crystal Palace - Bournemouth - Premier League
+SUMMARY:Keflavík - Njarðvík - Bónus deild karla - synsportisland
+DTSTART:20261230T191500
+DTEND:20261230T201500
+DTSTAMP:20261230T191500Z
+UID:2026-12-30T19:15:00/Keflavík - Njarðvík
+DESCRIPTION:Keflavík - Njarðvík - Bónus deild karla
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Newcastle - Nott. Forest - Premier League - synsportisland3
@@ -380,6 +363,14 @@ DTEND:20261230T202000
 DTSTAMP:20261230T192000Z
 UID:2026-12-30T19:20:00/Coventry - Brentford
 DESCRIPTION:Coventry - Brentford - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crystal Palace - Bournemouth - Premier League - synsport5
+DTSTART:20261230T192000
+DTEND:20261230T202000
+DTSTAMP:20261230T192000Z
+UID:2026-12-30T19:20:00/Crystal Palace - Bournemouth
+DESCRIPTION:Crystal Palace - Bournemouth - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Höttur - Sindri - Bónus deild karla - synsportisland2
@@ -429,5 +420,13 @@ DTEND:20261231T170000
 DTSTAMP:20261231T160000Z
 UID:2026-12-31T16:00:00/Sportsíldin 2026
 DESCRIPTION:Sportsíldin 2026 - Sportsíldin 2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Leeds - Everton - Premier League - synsport
+DTSTART:20270101T194000
+DTEND:20270101T204000
+DTSTAMP:20270101T194000Z
+UID:2027-01-01T19:40:00/Leeds - Everton
+DESCRIPTION:Leeds - Everton - Premier League
 END:VEVENT
 END:VCALENDAR
