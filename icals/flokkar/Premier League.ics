@@ -18,12 +18,12 @@ UID:2027-01-02T12:10:00/Brighton - Man. Utd.
 DESCRIPTION:Brighton - Man. Utd. - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Arsenal - Ipswich - Premier League - synsport3
+SUMMARY:Doc Zone - Premier League - synsport
 DTSTART:20270102T144000
 DTEND:20270102T154000
 DTSTAMP:20270102T144000Z
-UID:2027-01-02T14:40:00/Arsenal - Ipswich
-DESCRIPTION:Arsenal - Ipswich - Premier League
+UID:2027-01-02T14:40:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Liverpool - Coventry - Premier League - synsport2
@@ -34,12 +34,20 @@ UID:2027-01-02T14:40:00/Liverpool - Coventry
 DESCRIPTION:Liverpool - Coventry - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Doc Zone - Premier League - synsport
+SUMMARY:Arsenal - Ipswich - Premier League - synsport3
 DTSTART:20270102T144000
 DTEND:20270102T154000
 DTSTAMP:20270102T144000Z
-UID:2027-01-02T14:40:00/Doc Zone
-DESCRIPTION:Doc Zone - Premier League
+UID:2027-01-02T14:40:00/Arsenal - Ipswich
+DESCRIPTION:Arsenal - Ipswich - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunderland - Hull - Premier League - synsportisland4
+DTSTART:20270102T145000
+DTEND:20270102T155000
+DTSTAMP:20270102T145000Z
+UID:2027-01-02T14:50:00/Sunderland - Hull
+DESCRIPTION:Sunderland - Hull - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nott. Forest - Fulham - Premier League - synsport5
@@ -56,14 +64,6 @@ DTEND:20270102T155000
 DTSTAMP:20270102T145000Z
 UID:2027-01-02T14:50:00/Brentford - Crystal Palace
 DESCRIPTION:Brentford - Crystal Palace - Premier League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sunderland - Hull - Premier League - synsportisland4
-DTSTART:20270102T145000
-DTEND:20270102T155000
-DTSTAMP:20270102T145000Z
-UID:2027-01-02T14:50:00/Sunderland - Hull
-DESCRIPTION:Sunderland - Hull - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Laugardagsmörkin - Premier League - synsport2
@@ -106,14 +106,6 @@ UID:2027-01-03T18:35:00/Sunnudagsmessan
 DESCRIPTION:Sunnudagsmessan - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Doc Zone - Premier League - synsport
-DTSTART:20270105T191000
-DTEND:20270105T201000
-DTSTAMP:20270105T191000Z
-UID:2027-01-05T19:10:00/Doc Zone
-DESCRIPTION:Doc Zone - Premier League
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Arsenal - Brentford - Premier League - synsport3
 DTSTART:20270105T191000
 DTEND:20270105T201000
@@ -128,6 +120,14 @@ DTEND:20270105T201000
 DTSTAMP:20270105T191000Z
 UID:2027-01-05T19:10:00/Everton - Aston Villa
 DESCRIPTION:Everton - Aston Villa - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Doc Zone - Premier League - synsport
+DTSTART:20270105T191000
+DTEND:20270105T201000
+DTSTAMP:20270105T191000Z
+UID:2027-01-05T19:10:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brighton - Bournemouth - Premier League - synsport5
@@ -162,20 +162,20 @@ UID:2027-01-05T22:20:00/Þriðjudagsmörkin
 DESCRIPTION:Þriðjudagsmörkin - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Crystal Palace - Chelsea - Premier League - synsport2
-DTSTART:20270106T191000
-DTEND:20270106T201000
-DTSTAMP:20270106T191000Z
-UID:2027-01-06T19:10:00/Crystal Palace - Chelsea
-DESCRIPTION:Crystal Palace - Chelsea - Premier League
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fulham - Tottenham - Premier League - synsport3
 DTSTART:20270106T191000
 DTEND:20270106T201000
 DTSTAMP:20270106T191000Z
 UID:2027-01-06T19:10:00/Fulham - Tottenham
 DESCRIPTION:Fulham - Tottenham - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crystal Palace - Chelsea - Premier League - synsport2
+DTSTART:20270106T191000
+DTEND:20270106T201000
+DTSTAMP:20270106T191000Z
+UID:2027-01-06T19:10:00/Crystal Palace - Chelsea
+DESCRIPTION:Crystal Palace - Chelsea - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ipswich - Coventry - Premier League - synsport4
@@ -200,5 +200,13 @@ DTEND:20270106T232000
 DTSTAMP:20270106T222000Z
 UID:2027-01-06T22:20:00/Miðvikudagsmessan
 DESCRIPTION:Miðvikudagsmessan - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Man. Utd. - Newcastle - Premier League - synsport
+DTSTART:20270107T194000
+DTEND:20270107T204000
+DTSTAMP:20270107T194000Z
+UID:2027-01-07T19:40:00/Man. Utd. - Newcastle
+DESCRIPTION:Man. Utd. - Newcastle - Premier League
 END:VEVENT
 END:VCALENDAR

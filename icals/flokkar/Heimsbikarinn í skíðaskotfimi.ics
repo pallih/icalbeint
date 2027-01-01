@@ -2,40 +2,40 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - Heimsbikarinn í skíðaskotfimi - ical
 BEGIN:VEVENT
-SUMMARY:Pokljuka - Men's Sprint - Heimsbikarinn í skíðaskotfimi - euros
- port1
+SUMMARY:Pokljuka - Men's Relay - Heimsbikarinn í skíðaskotfimi - eurosp
+ ort1
 DTSTART:20270102T101500
 DTEND:20270102T111500
 DTSTAMP:20270102T101500Z
-UID:2027-01-02T10:15:00/Pokljuka - Men's Sprint
-DESCRIPTION:Pokljuka - Men's Sprint - Heimsbikarinn í skíðaskotfimi
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pokljuka - Women's Sprint - Heimsbikarinn í skíðaskotfimi - eur
- osport1
-DTSTART:20270102T130000
-DTEND:20270102T140000
-DTSTAMP:20270102T130000Z
-UID:2027-01-02T13:00:00/Pokljuka - Women's Sprint
-DESCRIPTION:Pokljuka - Women's Sprint - Heimsbikarinn í skíðaskotfimi
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pokljuka - Men's Relay - Heimsbikarinn í skíðaskotfimi - eurosp
- ort1
-DTSTART:20270103T102000
-DTEND:20270103T112000
-DTSTAMP:20270103T102000Z
-UID:2027-01-03T10:20:00/Pokljuka - Men's Relay
+UID:2027-01-02T10:15:00/Pokljuka - Men's Relay
 DESCRIPTION:Pokljuka - Men's Relay - Heimsbikarinn í skíðaskotfimi
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pokljuka - Women's Relay - Heimsbikarinn í skíðaskotfimi - euro
  sport1
+DTSTART:20270102T130000
+DTEND:20270102T140000
+DTSTAMP:20270102T130000Z
+UID:2027-01-02T13:00:00/Pokljuka - Women's Relay
+DESCRIPTION:Pokljuka - Women's Relay - Heimsbikarinn í skíðaskotfimi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pokljuka - Men's Sprint - Heimsbikarinn í skíðaskotfimi - euros
+ port1
+DTSTART:20270103T102000
+DTEND:20270103T112000
+DTSTAMP:20270103T102000Z
+UID:2027-01-03T10:20:00/Pokljuka - Men's Sprint
+DESCRIPTION:Pokljuka - Men's Sprint - Heimsbikarinn í skíðaskotfimi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pokljuka - Women's Sprint - Heimsbikarinn í skíðaskotfimi - eur
+ osport1
 DTSTART:20270103T130000
 DTEND:20270103T140000
 DTSTAMP:20270103T130000Z
-UID:2027-01-03T13:00:00/Pokljuka - Women's Relay
-DESCRIPTION:Pokljuka - Women's Relay - Heimsbikarinn í skíðaskotfimi
+UID:2027-01-03T13:00:00/Pokljuka - Women's Sprint
+DESCRIPTION:Pokljuka - Women's Sprint - Heimsbikarinn í skíðaskotfimi
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ruhpolding - Women's Relay - Heimsbikarinn í skíðaskotfimi - eu
@@ -45,5 +45,14 @@ DTEND:20270106T141500
 DTSTAMP:20270106T131500Z
 UID:2027-01-06T13:15:00/Ruhpolding - Women's Relay
 DESCRIPTION:Ruhpolding - Women's Relay - Heimsbikarinn í skíðaskotfimi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ruhpolding - Men's Relay - Heimsbikarinn í skíðaskotfimi - euro
+ sport1
+DTSTART:20270107T130000
+DTEND:20270107T140000
+DTSTAMP:20270107T130000Z
+UID:2027-01-07T13:00:00/Ruhpolding - Men's Relay
+DESCRIPTION:Ruhpolding - Men's Relay - Heimsbikarinn í skíðaskotfimi
 END:VEVENT
 END:VCALENDAR

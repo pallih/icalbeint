@@ -2,23 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Framundan í beinni// - syn - ical
 BEGIN:VEVENT
-SUMMARY:Bónus körfuboltakvöld - Bónus körfuboltakvöld - synsportisla
- nd
-DTSTART:20261231T120000
-DTEND:20261231T130000
-DTSTAMP:20261231T120000Z
-UID:2026-12-31T12:00:00/Bónus körfuboltakvöld
-DESCRIPTION:Bónus körfuboltakvöld - Bónus körfuboltakvöld
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sportsíldin 2026 - Sportsíldin 2026 - synsport
-DTSTART:20261231T160000
-DTEND:20261231T170000
-DTSTAMP:20261231T160000Z
-UID:2026-12-31T16:00:00/Sportsíldin 2026
-DESCRIPTION:Sportsíldin 2026 - Sportsíldin 2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:World Darts Championship - Matchroom Darts - synsportviaplay
 DTSTART:20270101T123000
 DTEND:20270101T133000
@@ -51,12 +34,12 @@ UID:2027-01-02T12:10:00/Brighton - Man. Utd.
 DESCRIPTION:Brighton - Man. Utd. - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Arsenal - Ipswich - Premier League - synsport3
+SUMMARY:Doc Zone - Premier League - synsport
 DTSTART:20270102T144000
 DTEND:20270102T154000
 DTSTAMP:20270102T144000Z
-UID:2027-01-02T14:40:00/Arsenal - Ipswich
-DESCRIPTION:Arsenal - Ipswich - Premier League
+UID:2027-01-02T14:40:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Liverpool - Coventry - Premier League - synsport2
@@ -67,12 +50,20 @@ UID:2027-01-02T14:40:00/Liverpool - Coventry
 DESCRIPTION:Liverpool - Coventry - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Doc Zone - Premier League - synsport
+SUMMARY:Arsenal - Ipswich - Premier League - synsport3
 DTSTART:20270102T144000
 DTEND:20270102T154000
 DTSTAMP:20270102T144000Z
-UID:2027-01-02T14:40:00/Doc Zone
-DESCRIPTION:Doc Zone - Premier League
+UID:2027-01-02T14:40:00/Arsenal - Ipswich
+DESCRIPTION:Arsenal - Ipswich - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunderland - Hull - Premier League - synsportisland4
+DTSTART:20270102T145000
+DTEND:20270102T155000
+DTSTAMP:20270102T145000Z
+UID:2027-01-02T14:50:00/Sunderland - Hull
+DESCRIPTION:Sunderland - Hull - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nott. Forest - Fulham - Premier League - synsport5
@@ -89,14 +80,6 @@ DTEND:20270102T155000
 DTSTAMP:20270102T145000Z
 UID:2027-01-02T14:50:00/Brentford - Crystal Palace
 DESCRIPTION:Brentford - Crystal Palace - Premier League
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sunderland - Hull - Premier League - synsportisland4
-DTSTART:20270102T145000
-DTEND:20270102T155000
-DTSTAMP:20270102T145000Z
-UID:2027-01-02T14:50:00/Sunderland - Hull
-DESCRIPTION:Sunderland - Hull - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Laugardagsmörkin - Premier League - synsport2
@@ -139,20 +122,20 @@ UID:2027-01-03T16:10:00/Man. City - Tottenham
 DESCRIPTION:Man. City - Tottenham - Premier League
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Panthers - Seahawks - NFL - synsport2
-DTSTART:20270103T175500
-DTEND:20270103T185500
-DTSTAMP:20270103T175500Z
-UID:2027-01-03T17:55:00/Panthers - Seahawks
-DESCRIPTION:Panthers - Seahawks - NFL
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NFL Red Zone - NFL - synsport3
 DTSTART:20270103T175500
 DTEND:20270103T185500
 DTSTAMP:20270103T175500Z
 UID:2027-01-03T17:55:00/NFL Red Zone
 DESCRIPTION:NFL Red Zone - NFL
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Panthers - Seahawks - NFL - synsport2
+DTSTART:20270103T175500
+DTEND:20270103T185500
+DTSTAMP:20270103T175500Z
+UID:2027-01-03T17:55:00/Panthers - Seahawks
+DESCRIPTION:Panthers - Seahawks - NFL
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sunnudagsmessan - Premier League - synsport
@@ -197,12 +180,12 @@ UID:2027-01-05T18:50:00/Lokasóknin
 DESCRIPTION:Lokasóknin - NFL
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Grindavík - Tindastóll - Bónus deild kvenna - synsportisland
+SUMMARY:Valur - Ármann - Bónus deild kvenna - synsportisland3
 DTSTART:20270105T190500
 DTEND:20270105T200500
 DTSTAMP:20270105T190500Z
-UID:2027-01-05T19:05:00/Grindavík - Tindastóll
-DESCRIPTION:Grindavík - Tindastóll - Bónus deild kvenna
+UID:2027-01-05T19:05:00/Valur - Ármann
+DESCRIPTION:Valur - Ármann - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fjölnir - Keflavík - Bónus deild kvenna - synsportisland2
@@ -213,20 +196,12 @@ UID:2027-01-05T19:05:00/Fjölnir - Keflavík
 DESCRIPTION:Fjölnir - Keflavík - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Valur - Ármann - Bónus deild kvenna - synsportisland3
+SUMMARY:Grindavík - Tindastóll - Bónus deild kvenna - synsportisland
 DTSTART:20270105T190500
 DTEND:20270105T200500
 DTSTAMP:20270105T190500Z
-UID:2027-01-05T19:05:00/Valur - Ármann
-DESCRIPTION:Valur - Ármann - Bónus deild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Doc Zone - Premier League - synsport
-DTSTART:20270105T191000
-DTEND:20270105T201000
-DTSTAMP:20270105T191000Z
-UID:2027-01-05T19:10:00/Doc Zone
-DESCRIPTION:Doc Zone - Premier League
+UID:2027-01-05T19:05:00/Grindavík - Tindastóll
+DESCRIPTION:Grindavík - Tindastóll - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Arsenal - Brentford - Premier League - synsport3
@@ -243,6 +218,14 @@ DTEND:20270105T201000
 DTSTAMP:20270105T191000Z
 UID:2027-01-05T19:10:00/Everton - Aston Villa
 DESCRIPTION:Everton - Aston Villa - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Doc Zone - Premier League - synsport
+DTSTART:20270105T191000
+DTEND:20270105T201000
+DTSTAMP:20270105T191000Z
+UID:2027-01-05T19:10:00/Doc Zone
+DESCRIPTION:Doc Zone - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brighton - Bournemouth - Premier League - synsport5
@@ -293,20 +276,37 @@ UID:2027-01-06T18:20:00/Stjarnan - Haukar
 DESCRIPTION:Stjarnan - Haukar - Bónus deild kvenna
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Keflavík - ÍR - 1. deild kvenna - ap_kkitv_001_prod
+DTSTART:20270106T190500
+DTEND:20270106T200500
+DTSTAMP:20270106T190500Z
+UID:2027-01-06T19:05:00/Keflavík - ÍR
+DESCRIPTION:Keflavík - ÍR - 1. deild kvenna
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Þór Þorlákshöfn - Þór Akureyri - 1. deild kvenna - ap_kkitv
+ _003_prod
+DTSTART:20270106T190500
+DTEND:20270106T200500
+DTSTAMP:20270106T190500Z
+UID:2027-01-06T19:05:00/Þór Þorlákshöfn - Þór Akureyri
+DESCRIPTION:Þór Þorlákshöfn - Þór Akureyri - 1. deild kvenna
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Skallagrímur - Njarðvík - 1. deild kvenna - ap_kkitv_002_prod
+DTSTART:20270106T190500
+DTEND:20270106T200500
+DTSTAMP:20270106T190500Z
+UID:2027-01-06T19:05:00/Skallagrímur - Njarðvík
+DESCRIPTION:Skallagrímur - Njarðvík - 1. deild kvenna
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Njarðvík - KR - Bónus deild kvenna - synsportisland
 DTSTART:20270106T190500
 DTEND:20270106T200500
 DTSTAMP:20270106T190500Z
 UID:2027-01-06T19:05:00/Njarðvík - KR
 DESCRIPTION:Njarðvík - KR - Bónus deild kvenna
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Crystal Palace - Chelsea - Premier League - synsport2
-DTSTART:20270106T191000
-DTEND:20270106T201000
-DTSTAMP:20270106T191000Z
-UID:2027-01-06T19:10:00/Crystal Palace - Chelsea
-DESCRIPTION:Crystal Palace - Chelsea - Premier League
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fulham - Tottenham - Premier League - synsport3
@@ -317,12 +317,28 @@ UID:2027-01-06T19:10:00/Fulham - Tottenham
 DESCRIPTION:Fulham - Tottenham - Premier League
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Crystal Palace - Chelsea - Premier League - synsport2
+DTSTART:20270106T191000
+DTEND:20270106T201000
+DTSTAMP:20270106T191000Z
+UID:2027-01-06T19:10:00/Crystal Palace - Chelsea
+DESCRIPTION:Crystal Palace - Chelsea - Premier League
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ipswich - Coventry - Premier League - synsport4
 DTSTART:20270106T192000
 DTEND:20270106T202000
 DTSTAMP:20270106T192000Z
 UID:2027-01-06T19:20:00/Ipswich - Coventry
 DESCRIPTION:Ipswich - Coventry - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Breiðablik - Selfoss - 1. deild kvenna - ap_kkitv_004_prod
+DTSTART:20270106T192000
+DTEND:20270106T202000
+DTSTAMP:20270106T192000Z
+UID:2027-01-06T19:20:00/Breiðablik - Selfoss
+DESCRIPTION:Breiðablik - Selfoss - 1. deild kvenna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Leeds - Man. City - Premier League - synsport
@@ -349,5 +365,69 @@ DTEND:20270106T232000
 DTSTAMP:20270106T222000Z
 UID:2027-01-06T22:20:00/Miðvikudagsmessan
 DESCRIPTION:Miðvikudagsmessan - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stjarnan - Valur - Bónus deild karla - synsportisland2
+DTSTART:20270107T190500
+DTEND:20270107T200500
+DTSTAMP:20270107T190500Z
+UID:2027-01-07T19:05:00/Stjarnan - Valur
+DESCRIPTION:Stjarnan - Valur - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tindastóll - Njarðvík - Bónus deild karla - synsportisland3
+DTSTART:20270107T190500
+DTEND:20270107T200500
+DTSTAMP:20270107T190500Z
+UID:2027-01-07T19:05:00/Tindastóll - Njarðvík
+DESCRIPTION:Tindastóll - Njarðvík - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KV - Snæfell - 1. deild karla - ap_kkitv_001_prod
+DTSTART:20270107T190500
+DTEND:20270107T200500
+DTSTAMP:20270107T190500Z
+UID:2027-01-07T19:05:00/KV - Snæfell
+DESCRIPTION:KV - Snæfell - 1. deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Skiptiborðið - Bónus deild karla - synsportisland
+DTSTART:20270107T191000
+DTEND:20270107T201000
+DTSTAMP:20270107T191000Z
+UID:2027-01-07T19:10:00/Skiptiborðið
+DESCRIPTION:Skiptiborðið - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Höttur - Álftanes - Bónus deild karla - synsportisland4
+DTSTART:20270107T192000
+DTEND:20270107T202000
+DTSTAMP:20270107T192000Z
+UID:2027-01-07T19:20:00/Höttur - Álftanes
+DESCRIPTION:Höttur - Álftanes - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Keflavík - Ármann - Bónus deild karla - synsportisland5
+DTSTART:20270107T192000
+DTEND:20270107T202000
+DTSTAMP:20270107T192000Z
+UID:2027-01-07T19:20:00/Keflavík - Ármann
+DESCRIPTION:Keflavík - Ármann - Bónus deild karla
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Man. Utd. - Newcastle - Premier League - synsport
+DTSTART:20270107T194000
+DTEND:20270107T204000
+DTSTAMP:20270107T194000Z
+UID:2027-01-07T19:40:00/Man. Utd. - Newcastle
+DESCRIPTION:Man. Utd. - Newcastle - Premier League
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tilþrifin - Bónus deild karla - synsportisland
+DTSTART:20270107T212500
+DTEND:20270107T222500
+DTSTAMP:20270107T212500Z
+UID:2027-01-07T21:25:00/Tilþrifin
+DESCRIPTION:Tilþrifin - Bónus deild karla
 END:VEVENT
 END:VCALENDAR
